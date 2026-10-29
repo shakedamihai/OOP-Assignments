@@ -1,10 +1,14 @@
 /**
  * Point.
  *
- * @author [Author Name]
- * © [YYYY]
+ * @author Shaked Amihai id 211444161
+ * © 2026
  */
 public class Point {
+    //the x coordinate
+    private double x;
+    //the y coordinate
+    private double y;
 
     /**
      * Construct a Point with coordinates `(x, y)`.
@@ -13,6 +17,8 @@ public class Point {
      * @param y coordinate y
      */
     public Point(double x, double y) {
+        this.x = x;
+        this.y = y;
     }
 
     /**
@@ -21,7 +27,8 @@ public class Point {
      * @return coordinate x
      */
     public double getX() {
-        return 0;
+
+        return this.x;
     }
 
     /**
@@ -30,7 +37,7 @@ public class Point {
      * @return coordinate y
      */
     public double getY() {
-        return 0;
+        return this.y;
     }
 
     /**
@@ -39,6 +46,7 @@ public class Point {
      * @param x coordinate x
      */
     public void setX(double x) {
+        this.x = x;
     }
 
     /**
@@ -47,6 +55,7 @@ public class Point {
      * @param y coordinate y
      */
     public void setY(double y) {
+        this.y = y;
     }
 
     /**
@@ -56,7 +65,8 @@ public class Point {
      * @return distance
      */
     public double distance(Point other) {
-        return 0;
+
+        return Math.sqrt((this.x - other.x) * (this.x - other.x) + (this.y - other.y) * (this.y - other.y));
     }
 
     /**
@@ -66,6 +76,10 @@ public class Point {
      * @return `true` if points have the same coordinates, `false` otherwise
      */
     public boolean isEqual(Point other) {
+
+        if (other != null && DoubleCheck.isEqual(this.x, other.x) && DoubleCheck.isEqual(this.y, other.y)) {
+            return true;
+        }
         return false;
     }
 
@@ -76,6 +90,30 @@ public class Point {
      * @return `true` if `this` belongs to `l`, `false` otherwise
      */
     public boolean belongsTo(LineSegment l) {
-        return false;
+        //the x value of the first point of the line
+        double x1 = l.getP1().getX();
+        //the x value of the second point of the line
+        double x2 = l.getP2().getX();
+        //the y value of the first point of the line
+        double y1 = l.getP1().getY();
+        //the y value of the second point of the line
+        double y2 = l.getP2().getY();
+
+        if (this.x < (Math.min(x1, x2) - DoubleCheck.EPSILON) || (this.x > Math.max(x1, x2) + DoubleCheck.EPSILON)
+                || this.y < (Math.min(y1, y2) - DoubleCheck.EPSILON)
+                || this.y > (Math.max(y1, y2) + DoubleCheck.EPSILON)) {
+            return false;
+        }
+        if (DoubleCheck.isEqual(x1, x2)) {
+            return (DoubleCheck.isEqual(this.x, x1));
+        }
+
+        //the slope
+        double a = (y1 - y2) / (x1 - x2);
+
+        //find the equation of the line
+        double b = y1 - a * x1;
+
+        return DoubleCheck.isEqual((a * this.x + b), this.y);
     }
 }
