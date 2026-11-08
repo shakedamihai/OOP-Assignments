@@ -16,8 +16,8 @@ import java.util.List;
  * Each step also draws the previous step's vectors as dashed grey lines, so the
  * summands behind every new arrow are visible.
  *
- * @author [Author Name]
- * © [YYYY]
+ * @author Shaked Amihai id 211444161
+ * © 2026
  */
 public class VectorRenderer {
     private static final double EPSILON = 1e-9;

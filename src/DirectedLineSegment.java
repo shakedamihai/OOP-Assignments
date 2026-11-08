@@ -1,10 +1,14 @@
 /**
  * DirectedLineSegment.
  *
- * @author [Author Name]
- * © [YYYY]
+ * @author Shaked Amihai id 211444161
+ * © 2026
  */
 public class DirectedLineSegment {
+
+    //the line segment
+    private LineSegment lineSegment;
+
     /**
      * Constructor.
      *
@@ -12,6 +16,7 @@ public class DirectedLineSegment {
      * @param end end point
      */
     public DirectedLineSegment(Point start, Point end) {
+        this.lineSegment = new LineSegment(start, end);
     }
 
     /**
@@ -20,7 +25,8 @@ public class DirectedLineSegment {
      * @return start point
      */
     public Point getStart() {
-        return null;
+
+        return this.lineSegment.getP1();
     }
 
     /**
@@ -29,7 +35,8 @@ public class DirectedLineSegment {
      * @return end point
      */
     public Point getEnd() {
-        return null;
+
+        return this.lineSegment.getP2();
     }
 
     /**
@@ -38,6 +45,7 @@ public class DirectedLineSegment {
      * @param start start point
      */
     public void setStart(Point start) {
+        this.lineSegment.setP1(start);
     }
 
     /**
@@ -46,6 +54,7 @@ public class DirectedLineSegment {
      * @param end end point
      */
     public void setEnd(Point end) {
+        this.lineSegment.setP2(end);
     }
 
     /**
@@ -54,7 +63,7 @@ public class DirectedLineSegment {
      * @return length
      */
     public double length() {
-        return 0;
+        return this.lineSegment.length();
     }
 
     /**
@@ -63,7 +72,8 @@ public class DirectedLineSegment {
      * @return middle
      */
     public Point middle() {
-        return null;
+
+        return this.lineSegment.middle();
     }
 
     /**
@@ -73,7 +83,9 @@ public class DirectedLineSegment {
      * @return `true` if line segments have the same start-end-points, `false` otherwise
      */
     public boolean isEqual(DirectedLineSegment other) {
-        return false;
+
+        return (this.lineSegment.getP1().isEqual(other.lineSegment.getP1())
+                && this.lineSegment.getP2().isEqual(other.lineSegment.getP2()));
     }
 
     /**
@@ -82,7 +94,8 @@ public class DirectedLineSegment {
      * @return inverse
      */
     public DirectedLineSegment inverse() {
-        return null;
+
+        return new DirectedLineSegment(this.getEnd(), this.getStart());
     }
 
     /**
@@ -91,6 +104,6 @@ public class DirectedLineSegment {
      * @return line segment
      */
     public LineSegment toLineSegment() {
-        return null;
+        return new LineSegment(this.getStart(), this.getEnd());
     }
 }

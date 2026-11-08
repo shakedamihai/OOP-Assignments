@@ -46,6 +46,7 @@ public class LineSegment {
      * @param p1 first point
      */
     public void setP1(Point p1) {
+
         this.p1 = new Point(p1.getX(), p1.getY());
     }
 
@@ -101,9 +102,6 @@ public class LineSegment {
      */
     public boolean contains(Point p) {
 
-        double distance1 = this.p1.distance(p);
-        double distance2 = this.p2.distance(p);
-        double total = this.length();
-        return DoubleCheck.isEqual(distance1 + distance2, total);
+        return DoubleCheck.isPointOnSEgment(p, this.p1, this.p2);
     }
 }

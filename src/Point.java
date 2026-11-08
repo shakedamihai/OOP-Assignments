@@ -77,10 +77,7 @@ public class Point {
      */
     public boolean isEqual(Point other) {
 
-        if (other != null && DoubleCheck.isEqual(this.x, other.x) && DoubleCheck.isEqual(this.y, other.y)) {
-            return true;
-        }
-        return false;
+        return  (DoubleCheck.isEqualDouble(this.x, other.x) && DoubleCheck.isEqualDouble(this.y, other.y));
     }
 
     /**
@@ -90,30 +87,6 @@ public class Point {
      * @return `true` if `this` belongs to `l`, `false` otherwise
      */
     public boolean belongsTo(LineSegment l) {
-        //the x value of the first point of the line
-        double x1 = l.getP1().getX();
-        //the x value of the second point of the line
-        double x2 = l.getP2().getX();
-        //the y value of the first point of the line
-        double y1 = l.getP1().getY();
-        //the y value of the second point of the line
-        double y2 = l.getP2().getY();
-
-        if (this.x < (Math.min(x1, x2) - DoubleCheck.EPSILON) || (this.x > Math.max(x1, x2) + DoubleCheck.EPSILON)
-                || this.y < (Math.min(y1, y2) - DoubleCheck.EPSILON)
-                || this.y > (Math.max(y1, y2) + DoubleCheck.EPSILON)) {
-            return false;
-        }
-        if (DoubleCheck.isEqual(x1, x2)) {
-            return (DoubleCheck.isEqual(this.x, x1));
-        }
-
-        //the slope
-        double a = (y1 - y2) / (x1 - x2);
-
-        //find the equation of the line
-        double b = y1 - a * x1;
-
-        return DoubleCheck.isEqual((a * this.x + b), this.y);
+        return DoubleCheck.isPointOnSEgment(this, l.getP1(), l.getP2());
     }
 }

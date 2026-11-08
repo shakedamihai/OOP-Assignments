@@ -1,10 +1,16 @@
 /**
  * Vector.
  *
- * @author [Author Name]
- * © [YYYY]
+ * @author Shaked Amihai id 211444161
+ * © 2026
  */
 public class Vector {
+
+    //coordinate x
+    private  double x;
+    //coordinate y
+    private double y;
+
     /**
      * Constructor.
      *
@@ -12,6 +18,8 @@ public class Vector {
      * @param y coordinate y
      */
     public Vector(double x, double y) {
+        this.x = x;
+        this.y = y;
     }
 
     /**
@@ -21,7 +29,7 @@ public class Vector {
      * @param end non-null endpoint; its coordinates are the vector components
      */
     public Vector(Point end) {
-        // TODO: Implement the constructor described in README Part 2.
+        this(end.getX(), end.getY());
     }
 
     /**
@@ -32,7 +40,7 @@ public class Vector {
      * @param end non-null end point
      */
     public Vector(Point start, Point end) {
-        // TODO: Implement the constructor described in README Part 2.
+        this((end.getX() - start.getX()), (end.getY() - start.getY()));
     }
 
     /**
@@ -42,7 +50,7 @@ public class Vector {
      * @param line non-null directed line segment
      */
     public Vector(DirectedLineSegment line) {
-        // TODO: Implement the constructor described in README Part 2.
+        this((line.getEnd().getX() - line.getStart().getX()), (line.getEnd().getY() - line.getStart().getY()));
     }
 
     /**
@@ -51,7 +59,8 @@ public class Vector {
      * @return coordinate x
      */
     public double getX() {
-        return 0;
+
+        return this.x;
     }
 
     /**
@@ -60,7 +69,8 @@ public class Vector {
      * @return coordinate y
      */
     public double getY() {
-        return 0;
+
+        return this.y;
     }
 
     /**
@@ -69,7 +79,8 @@ public class Vector {
      * @return length
      */
     public double getLength() {
-        return 0;
+
+        return Math.sqrt(this.x * this.x + this.y * this.y);
     }
 
     /**
@@ -79,7 +90,11 @@ public class Vector {
      * @return direction
      */
     public double getDirection() {
-        return 0;
+
+        if (DoubleCheck.isEqualDouble(this.x, 0) && DoubleCheck.isEqualDouble(this.y, 0)) {
+            return 0;
+        }
+        return Math.atan2(y, x);
     }
 
     /**
@@ -88,6 +103,7 @@ public class Vector {
      * @param x coordinate x
      */
     public void setX(double x) {
+        this.x = x;
     }
 
     /**
@@ -96,6 +112,7 @@ public class Vector {
      * @param y coordinate y
      */
     public void setY(double y) {
+        this.y = y;
     }
 
     /**
@@ -104,6 +121,9 @@ public class Vector {
      * @param length length
      */
     public void setLength(double length) {
+        double newRatio = length / this.getLength();
+        this.x = this.x * newRatio;
+        this.y = this.y * newRatio;
     }
 
     /**
@@ -112,6 +132,8 @@ public class Vector {
      * @param direction direction (angle in radians)
      */
     public void setDirection(double direction) {
+        this.x = this.getLength() * Math.cos(direction);
+        this.y = this.getLength() * Math.sin(direction);
     }
 
     /**
@@ -120,7 +142,8 @@ public class Vector {
      * @return point
      */
     public Point coordinates() {
-        return null;
+
+        return new Point(this.x, this.y);
     }
 
     /**
@@ -130,7 +153,8 @@ public class Vector {
      * @return `true` if `this` and `other` are the same vector mathematically, `false` otherwise.
      */
     public boolean isEqual(Vector other) {
-        return false;
+
+        return ((DoubleCheck.isEqualDouble(this.x, other.x)) && (DoubleCheck.isEqualDouble(this.y, other.y)));
     }
 
     /**
@@ -140,7 +164,8 @@ public class Vector {
      * @return vector sum
      */
     public Vector add(Vector other) {
-        return null;
+
+        return new Vector((this.x + other.x), this.y + other.y);
     }
 
     /**
@@ -151,7 +176,8 @@ public class Vector {
      * @return vector sum
      */
     public static Vector sum(Vector first, Vector second) {
-        return null;
+
+        return first.add(second);
     }
 
     /**
@@ -161,7 +187,8 @@ public class Vector {
      * @return scaled vector
      */
     public Vector scale(double scalar) {
-        return null;
+
+        return new Vector(this.x *  scalar, this.y * scalar);
     }
 
     /**
@@ -172,7 +199,8 @@ public class Vector {
      * @return cross product `this` X `other`
      */
     public double crossProduct(Vector other) {
-        return 0;
+
+        return (this.x * other.y - this.y * other.x);
     }
 
     /**
@@ -182,6 +210,7 @@ public class Vector {
      * @return dot product `this` . `other`
      */
     public double dotProduct(Vector other) {
-        return 0;
+
+        return (this.x * other.x + this.y * other.y);
     }
 }
