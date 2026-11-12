@@ -29,11 +29,23 @@ public final class DoubleCheck {
      * @param endPoint the end.
      * @return true if the point lies on a segment, false otherwise.
      */
-    public static  boolean isPointOnSEgment(Point point, Point startPoint, Point endPoint) {
-       double distanceStartToPoint = startPoint.distance(point);
-       double distanceEndToPoint = endPoint.distance(point);
-       double segmentLength = startPoint.distance(endPoint);
+    public static  boolean isPointOnSegment(Point point, Point startPoint, Point endPoint) {
+       double minX = Math.min(startPoint.getX(), endPoint.getX());
+        double maxX = Math.max(startPoint.getX(), endPoint.getX());
+        double minY = Math.min(startPoint.getY(), endPoint.getY());
+        double maxY = Math.max(startPoint.getY(), endPoint.getY());
 
-       return  isEqualDouble(distanceStartToPoint + distanceEndToPoint, segmentLength);
+        if ((point.getX() < minX - EPSILON || point.getX() > maxX + EPSILON
+        || point.getY() < minY - EPSILON || point.getY() > maxY + EPSILON)) {
+            return false;
+        }
+
+        double deltaX1 = point.getX() - startPoint.getX();
+        double deltaY1 = point.getY() - startPoint.getY();
+        double deltaX2 = endPoint.getX() - startPoint.getX();
+        double deltaY2 = endPoint.getY() - startPoint.getY();
+
+        return isEqualDouble(deltaX1 * deltaY2, deltaY1 * deltaX2);
+
     }
 }
