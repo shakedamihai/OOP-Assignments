@@ -1,10 +1,13 @@
 /**
  * Bike.
  *
- * @author [Author Name]
- * © [YYYY]
+ * @author Shaked Amihai id 211444161
+ * © 2026
  */
 public class Bike extends Vehicle {
+
+    //The size of the bike.
+    private static final int BIKE_SIZE = 1;
 
     /**
      * Construct a Bike with the given license plate.
@@ -12,15 +15,6 @@ public class Bike extends Vehicle {
      * @param licensePlate license plate
      */
     public Bike(String licensePlate) {
-    }
-
-    @Override
-    public int getSize() {
-        return 0;
-    }
-
-    @Override
-    public String getLicensePlate() {
-        return null;
+        super(BIKE_SIZE, licensePlate);
     }
 }

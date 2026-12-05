@@ -1,12 +1,20 @@
+import java.util.ArrayList;
 import java.util.Collection;
+import java.util.TreeSet;
 
 /**
  * ParkingFloor.
  *
- * @author [Author Name]
- * © [YYYY]
+ * @author Shaked Amihai id 211444161
+ * © 2026
  */
 public class ParkingFloor {
+
+    //Floor number
+    private int floorNumber;
+    //A Collection of parking spots
+    private Collection<ParkingSpot> spots;
+
 
     /**
      * Construct a ParkingFloor with the given floor number.
@@ -15,6 +23,8 @@ public class ParkingFloor {
      * @param floorNumber floor number
      */
     public ParkingFloor(int floorNumber) {
+        this.floorNumber = floorNumber;
+        this.spots = new TreeSet<>((spots1, spots2) -> Integer.compare(spots1.getSpotId(), spots2.getSpotId()));
     }
 
     /**
@@ -23,7 +33,7 @@ public class ParkingFloor {
      * @return floor number
      */
     public int getFloorNumber() {
-        return 0;
+        return this.floorNumber;
     }
 
     /**
@@ -32,7 +42,8 @@ public class ParkingFloor {
      * @return collection of parking spots
      */
     public Collection<ParkingSpot> getSpots() {
-        return null;
+
+        return new ArrayList<>(this.spots);
     }
 
     /**
@@ -41,5 +52,6 @@ public class ParkingFloor {
      * @param spot parking spot to add
      */
     public void addSpot(ParkingSpot spot) {
+        this.spots.add(spot);
     }
 }

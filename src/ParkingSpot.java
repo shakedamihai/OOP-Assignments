@@ -1,10 +1,17 @@
 /**
  * ParkingSpot.
  *
- * @author [Author Name]
- * © [YYYY]
+ * @author Shaked Amihai id 211444161
+ * © 2026
  */
 public class ParkingSpot {
+
+    //Max vehicle size.
+    private int maxVehicleSize;
+    //Spot ID.
+    private int spotId;
+    //Occupied status.
+    private boolean occupied;
 
     /**
      * Construct a ParkingSpot with the given max vehicle size and spot ID.
@@ -14,6 +21,9 @@ public class ParkingSpot {
      * @param spotId         spot ID
      */
     public ParkingSpot(int maxVehicleSize, int spotId) {
+        this.maxVehicleSize = maxVehicleSize;
+        this.spotId = spotId;
+        this.occupied = false;
     }
 
     /**
@@ -22,7 +32,7 @@ public class ParkingSpot {
      * @return max vehicle size
      */
     public int getMaxVehicleSize() {
-        return 0;
+        return this.maxVehicleSize;
     }
 
     /**
@@ -31,7 +41,7 @@ public class ParkingSpot {
      * @return spot ID
      */
     public int getSpotId() {
-        return 0;
+        return this.spotId;
     }
 
     /**
@@ -40,7 +50,7 @@ public class ParkingSpot {
      * @return `true` if occupied, `false` otherwise
      */
     public boolean isOccupied() {
-        return false;
+        return this.occupied;
     }
 
     /**
@@ -49,5 +59,6 @@ public class ParkingSpot {
      * @param occupied occupied status
      */
     public void setOccupied(boolean occupied) {
+        this.occupied = occupied;
     }
 }
