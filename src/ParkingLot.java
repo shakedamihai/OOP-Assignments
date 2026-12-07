@@ -15,6 +15,7 @@ public class ParkingLot {
     public static final int HOURLY_RATE = 10;
     private Collection<ParkingFloor> floors;
     private Map<String, ParkingRecord> activeRecords;
+    private ParkingStrategy parkingLotStrategy;
     private static final int FREE_DURATION_TIME = 15;
     private static final int HOUR = 60;
     /**
@@ -24,11 +25,21 @@ public class ParkingLot {
         this.floors = new TreeSet<>((floor1, floor2)
                 -> Integer.compare(floor1.getFloorNumber(), floor2.getFloorNumber()));
         this.activeRecords = new LinkedHashMap<>();
+        this.parkingLotStrategy = new SmallestFitParkingStrategy();
+    }
+    /**
+     *Constructor with parking strategy.
+     *  @param parkingStrategy the choose's strategy.
+     */
+    public ParkingLot(ParkingStrategy parkingStrategy) {
+        this.floors = new TreeSet<>((floor1, floor2)
+                -> Integer.compare(floor1.getFloorNumber(), floor2.getFloorNumber()));
+        this.activeRecords = new LinkedHashMap<>();
+        this.parkingLotStrategy = parkingStrategy;
     }
 
     /**
      * Return the collection of floors in the parking lot.
-     *
      * @return collection of floors
      */
     public Collection<ParkingFloor> getFloors() {
@@ -37,7 +48,6 @@ public class ParkingLot {
 
     /**
      * Add a floor to the parking lot.
-     *
      * @param floor floor to add
      */
     public void addFloor(ParkingFloor floor) {
@@ -66,32 +76,10 @@ public class ParkingLot {
      * @return `true` if successful, `false` otherwise
      */
     public boolean parkVehicle(Vehicle v) {
-        if (this.activeRecords.containsKey(v.getLicensePlate())) {
-            return false;
-        }
-        //Vehicle size.
-        int vehicleSize = v.getSize();
-        //Optional spot to Park.
-        ParkingSpot optionalSpot = null;
-
-        for (ParkingFloor floor : this.floors) {
-            for (ParkingSpot spot : floor.getSpots()) {
-                if (!spot.isOccupied() && spot.getMaxVehicleSize() >= vehicleSize) {
-                    if (spot.getMaxVehicleSize() == vehicleSize) {
-                        spot.setOccupied(true);
-                        ParkingRecord record = new ParkingRecord(spot, v.getLicensePlate());
-                        this.activeRecords.put(v.getLicensePlate(), record);
-                        return true;
-                    }
-                    if (optionalSpot == null || optionalSpot.getMaxVehicleSize() > spot.getMaxVehicleSize()) {
-                        optionalSpot = spot;
-                    }
-                }
-            }
-        }
-        if (optionalSpot != null) {
-            optionalSpot.setOccupied(true);
-            ParkingRecord record = new ParkingRecord(optionalSpot, v.getLicensePlate());
+        ParkingSpot spot = this.parkingLotStrategy.findSpot(v, this.floors);
+        if (spot != null) {
+            spot.setOccupied(true);
+            ParkingRecord record = new ParkingRecordImplements(spot, v);
             this.activeRecords.put(v.getLicensePlate(), record);
             return true;
         }
@@ -118,11 +106,10 @@ public class ParkingLot {
     }
 
     /**
-     * Print all currently active parking records.
+     * Returning the current active parking records.
+     * @return currently active parking records.
      */
-    public void displayParkingRecords() {
-        for (ParkingRecord record : this.activeRecords.values()) {
-            System.out.println(record.getSpot().getSpotId() + " : " + record.getLicensePlate());
-        }
+    public Collection<ParkingRecord> getRecords() {
+        return new ArrayList<>(this.activeRecords.values());
     }
 }
