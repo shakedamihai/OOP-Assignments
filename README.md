@@ -1,9 +1,10 @@
-# Assigment 3: Automated Parking Lot
+# Parking Lot Notifications (Observer Pattern)
 
-Up to this point, our assignments have heavily focused on mathematical operations and low-level class interactions. Starting now, we are shifting our paradigm toward **System Design**.
+This assignment continues the parking-lot system you built in Assignments 3 and 4. Your `ParkingLot` already manages floors, spots, and vehicles, and selects spots through a pluggable `ParkingStrategy`. Now we will make it **reactive**.
 
-In this assignment, you will build the core domain model for an automated parking lot system. You will need to utilize Inheritance, Abstract classes, Interfaces, and Collections to manage the lot's state and logic.
+In a real parking facility, many independent components care about what happens inside the lot: a digital sign at the entrance shows how many spots are free, an audit system logs every entry and exit, and an alert system warns staff when the lot fills up. We do **not** want `ParkingLot` to know about every one of these components — that would couple our clean domain model to displays, loggers, and alarms, and we'd have to edit `ParkingLot` every time a new consumer appears.
 
+The **Observer Pattern** solves exactly this. `ParkingLot` becomes the **Subject**: it knows only that *some* listeners want to be notified, and it broadcasts events as they happen. Each interested component implements a common listener interface and **subscribes**. Neither side depends on the other's concrete type.
 
 ## Getting Started
 ### Requirements
@@ -12,219 +13,83 @@ In this assignment, you will build the core domain model for an automated parkin
 
 ### Get the code
 ```bash
-git clone -b assignment3 https://github.com/RonieKrasniker/OOP-Assignments.git
+git clone -b assignment5 https://github.com/RonieKrasniker/OOP-Assignments.git
 cd OOP-Assignments
 ```
-`-b assignment3` checks out this assignment's branch.
+`-b assignment5` checks out this assignment's branch.
 
 ### What you may change
 - Write all your code in the `src/` folder.
 - **Do not change anything outside `src/`.** This includes `build.xml`, the `checkstyle/`, `lib/` and `test/` folders.
 
 
+## Part 1: The Listener Interface
 
-## Part 0: Plan Your Design First (UML)
-
-Before writing a single line of code, you must plan your design. Well-structured object-oriented systems are designed *before* they are implemented — building that habit is the point of this part.
-
-Produce a **UML class diagram** that models the system described in the parts below. Your diagram must show:
-
-* Every class and interface you intend to create (`Vehicle`, `Bike`, `Car`, `Truck`, `ParkingSpot`, `ParkingFloor`, `ParkingLot`, and any others you introduce).
-* Each class's key fields and public methods.
-* The **relationships** between them, using correct UML notation:
-  * **Inheritance** — e.g. `Bike` / `Car` / `Truck` extending the abstract `Vehicle` — drawn with the hollow-triangle arrow.
-  * **Composition / aggregation** — e.g. a `ParkingFloor` holds many `ParkingSpot`s and a `ParkingLot` holds many `ParkingFloor`s — annotated with multiplicities (`1`, `*`, `0..1`, etc.).
-
-You may use any tool you like (draw.io, PlantUML, Mermaid, Lucidchart, …) or even draw it neatly by hand and photograph it. Submit it at the root of your project as `design.<ext>`. Acceptable forms are a rendered image (`.png` / `.pdf`), text-based source (`.puml` / `.md`), **or both** — e.g. a `.puml` source alongside its rendered `.png`. Submitting both the source and a rendered image is encouraged, since the source is easy to revise and the image is easy to read.
-
-This diagram is a **required deliverable**. It does not need to match your final code perfectly — designs evolve as you implement — but it must be a genuine, complete plan of the system, not a picture reverse-engineered from finished code.
-
-## Part 1: Vehicle Hierarchy
-
-Your system must handle different types of vehicles. You will need to design an `abstract class Vehicle` that encapsulates the common properties of all vehicles.
-
-Each `Vehicle` must have the following properties:
-
-* Vehicle size (`int`)
-* License plate (`String`)
-
-Required public methods:
-
-* `int getSize()` — return the vehicle size.
-* `String getLicensePlate()` — return the license plate.
-
-You must implement three concrete classes that inherit from `Vehicle`:
-
-* `Bike`
-* `Car`
-* `Truck`
-
-Each concrete vehicle type must have a fixed, hardcoded size that is assigned automatically during instantiation (the user of the class should only need to provide the license plate). The exact size values are up to you, but they must maintain the logical ordering: `Bike < Car < Truck`.
-
-*(Hint: Think about how you will assign the specific size to each vehicle type during instantiation!)*
-
-## Part 2: Parking Lot Architecture
-
-You will build the structural representation of the parking lot using the following entities:
-
-### `ParkingSpot`
-
-Represents a single physical spot where a vehicle can be parked.
-
-* Max vehicle size (`int`)
-* Spot ID (`int`)
-* Occupied status (`boolean`)
-
-Constructor:
+Define an interface `ParkingLotListener` with the following callbacks. You **must** use these exact names and signatures so the automated tests can register their own listener and verify your events:
 
 ```java
-public ParkingSpot(int maxVehicleSize, int spotId)
+public interface ParkingLotListener {
+    /** Called after a vehicle is successfully parked. */
+    void onVehicleParked(ParkingRecord record);
+
+    /** Called after a vehicle is successfully unparked. `fee` is the value returned by unparkVehicle. */
+    void onVehicleUnparked(ParkingRecord record, int fee);
+
+    /** Called at the moment the lot becomes completely full (its last free spot is taken). */
+    void onLotFull();
+
+    /** Called at the moment the lot stops being full (a spot frees up while the lot was full). */
+    void onSpotAvailable();
+}
 ```
 
-A newly created spot is unoccupied by default.
+`ParkingRecord` is the interface you defined in Assignment 4 (`getVehicle()`, `getSpot()`).
 
-Required public methods:
+## Part 2: Making `ParkingLot` a Subject
 
-* `int getMaxVehicleSize()` — return the max vehicle size this spot can hold.
-* `int getSpotId()` — return the spot ID.
-* `boolean isOccupied()` — return `true` if the spot is currently occupied.
-* `void setOccupied(boolean occupied)` — set the occupied status of this spot.
-
-### `ParkingFloor`
-
-Represents a distinct level in the parking lot.
-
-* Floor number (`int`)
-* A Collection of parking spots (`ParkingSpot`)
-
-Constructor:
+Add subscription management to your `ParkingLot`:
 
 ```java
-public ParkingFloor(int floorNumber)
+public void addListener(ParkingLotListener listener)
+public void removeListener(ParkingLotListener listener)
 ```
 
-A newly created floor has no parking spots.
+* Listeners are notified in the order they were added.
+* It must be safe to register multiple listeners, and to add or remove listeners between operations.
 
-Required public methods:
+Now wire your existing `parkVehicle` and `unparkVehicle` methods to broadcast events. The `onLotFull` / `onSpotAvailable` events are **edge-triggered** — they fire only on the transition, not on every operation:
 
-* `int getFloorNumber()` — return the floor number.
-* `Collection<ParkingSpot> getSpots()` — return the collection of parking spots on this floor.
-* `void addSpot(ParkingSpot spot)` — add a parking spot to this floor.
+* **On a successful `parkVehicle`:**
+  1. Fire `onVehicleParked(record)` with the record that was just created.
+  2. If that park took the lot's **last** free spot (the lot now has zero free spots, and had at least one immediately before), fire `onLotFull()`.
+* **On a failed `parkVehicle`** (no fitting spot, returns `false`): fire **nothing**.
+* **On a successful `unparkVehicle`** (a matching vehicle was found):
+  1. Fire `onVehicleUnparked(record, fee)` with the removed record and the calculated fee.
+  2. If the lot was **full** (zero free spots) immediately before this unpark and now has a free spot, fire `onSpotAvailable()`.
+* **On a failed `unparkVehicle`** (license plate not found, returns `-1`): fire **nothing**.
 
-## Part 3: Business Logic & Core Methods
+"Free spots" is derived from the authoritative `ParkingSpot.isOccupied()` state across all floors. A lot with no spots at all is never considered "full" (a `parkVehicle` on it simply fails).
 
-The entry-point of the system should be called `ParkingLot`.
+**Order of operations matters:** update the lot's state (occupy/free the spot, add/remove the record) **before** you fire the corresponding event, so that a listener that queries the lot from inside its callback sees consistent state.
 
-`ParkingLot` must have a **default constructor** (no parameters) that initializes an empty lot. You must then provide methods to build up the lot's structure.
+## Part 3: Concrete Listeners
 
-The hourly rate should be defined as a **public static constant** `HOURLY_RATE` inside the `ParkingLot` class.
+Implement **at least two** concrete classes that implement `ParkingLotListener`. The exact names and internals are up to you, but they must be genuinely different consumers of the events. For example:
 
-Your `ParkingLot` class must implement the following `public` methods to interact with the system:
+* **An availability sign** — keeps a running count of free spots; prints the current availability on every park/unpark, prints something like `LOT FULL` on `onLotFull()`, and `SPOTS AVAILABLE` on `onSpotAvailable()`.
+* **An audit log** — appends a human-readable line for every park and unpark event (license plate, spot ID, and — for unparks — the fee), either to standard output or to an in-memory list it exposes.
 
-### 1. Getters
+A listener must react to events **only** through the interface callbacks; it must not reach into `ParkingLot`'s internals.
 
-* `Collection<ParkingFloor> getFloors()` — return the collection of floors in the parking lot.
+## Part 4: Demonstration & What to Submit
 
-### 2. Adding a Floor
+Write a `Main` that:
 
-```java
-public void addFloor(ParkingFloor floor)
-```
+1. Builds a small lot (a couple of floors with a few spots) using your Assignment 4 `ParkingLot`.
+2. Registers at least two of your concrete listeners.
+3. Parks vehicles until the lot fills up (demonstrating `onVehicleParked` and a single `onLotFull`), then unparks one (demonstrating `onVehicleUnparked` with a fee and a single `onSpotAvailable`).
 
-Add a floor to the parking lot.
+Submit:
 
-### 3. Parking a Vehicle
-
-```java
-public boolean parkVehicle(Vehicle v)
-```
-
-Attempt to park the provided vehicle in the parking lot. Return `true` if successful and `false` if not (e.g., if the lot is full or no adequately sized spot exists).
-
-**Spot Allocation Rules:**
-The parking spot assigned to the vehicle must be determined according to these strict rules:
-
-1. Floors must be iterated in ascending order by their floor number.
-2. Spots on a floor must be iterated in ascending order by their Spot ID.
-3. The **smallest possible spot** that fits the vehicle must be used (to optimize space utilization).
-
-### 4. Unparking a Vehicle & Calculating Fees
-
-```java
-public int unparkVehicle(String licensePlate, int durationInMinutes)
-```
-
-Unpark the vehicle associated with the given license plate. Return the calculated parking fee based on the hourly rate and the provided duration. If no vehicle with the given license plate is currently parked, return `-1`.
-
-**Fee Calculation Rules:**
-
-* If the vehicle is parked for 15 minutes or less, parking is entirely free.
-* If the vehicle is parked for 16 minutes or more, each hour is paid in full. This includes partial hours (e.g., 2 hours and 1 minute will cost the exact same as 3 full hours).
-
-### 5. Displaying Active Records
-
-```java
-public void displayParkingRecords()
-```
-
-Print all currently active parking records.
-Think about storing parking records in a way that allows for easy display (retrieval) and easy insert preserving order
-
-**Output Requirements:**
-
-* Records **must** be printed in the exact same order that they were created (insertion order). *(Design constraint: carefully consider which Java Collection preserves insertion order while also supporting easy removal of a record from the middle.)*
-* Use the format `<SpotID> : <Vehicle license plate>`. Extra spaces around the `:` are not critical, but **blank lines are**: print only the currently active records, with **no blank lines**. In particular, when a vehicle in the middle of the order is unparked, its record must disappear entirely and **not** leave a gap (an empty line) where it used to be. *(Think about why a naïve structure — e.g. a spot-indexed array — would print such gaps, and choose your collection accordingly.)*
-* Each parking record should be printed on a separate line.
-* *Note: The angle brackets `< >` are not part of the format.* For example: `12 : 859-05-734`.
-
-## Submission
-
-Implement `Vehicle`, `Car`, `Bike`, `Truck`, `ParkingSpot`, `ParkingFloor`, and
-`ParkingLot`.
-
-Submit a single **`Assignment3.zip`** file containing a top-level `src` directory with:
-
-- `Vehicle.java`
-- `Car.java`
-- `Bike.java`
-- `Truck.java`
-- `ParkingSpot.java`
-- `ParkingFloor.java`
-- `ParkingLot.java`
-- The provided `Main.java`, unchanged (without local practice checks).
-- Any helper classes required by your implementation.
-
-In addition, the ZIP must contain your **UML class diagram** at the top level, next to `src/`. 
-
-The ZIP should have this structure:
-
-```text
-Assignment3.zip
-├── design.<ext>
-└── src/
-    ├── Vehicle.java
-    ├── Car.java
-    ├── Bike.java
-    ├── Truck.java
-    ├── ParkingSpot.java
-    ├── ParkingFloor.java
-    ├── ParkingLot.java
-    ├── Main.java
-    └── ... additional helper classes
-```
-
-Do not include local practice checks, compiled `.class` files, tests, libraries,
-IDE settings, or the entire project directory.
-
-Before submitting, run:
-
-```bash
-ant clean
-ant check-all
-ant test
-```
-
-Ensure that your code compiles, Checkstyle reports no errors, and all tests pass.
-
-Submit through the Submit system and verify that you receive a confirmation
-email stating that your submission passed the automated tests.
+* All `.java` files: the `ParkingLotListener` interface, your updated `ParkingLot`, your concrete listeners, and the supporting classes carried over from Assignments 3–4.
+* Your implementation is graded by an automated test suite that registers its **own** `ParkingLotListener` and asserts which callbacks fire — and with what arguments — for a scripted sequence of park/unpark calls. The **timing and arguments of your events** are the contract, not any specific console output.
