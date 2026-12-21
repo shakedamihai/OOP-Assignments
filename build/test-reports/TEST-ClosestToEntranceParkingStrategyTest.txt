@@ -1,0 +1,4 @@
+------------- Standard Output ---------------
+error at LeadPipeInputStream.read():  Pipe closed
+error at LeadPipeInputStream.read():  Pipe closed
+------------- ---------------- ---------------

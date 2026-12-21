@@ -1,0 +1,996 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<testsuites>
+  <testsuite aborted="0" failures="0" id="0" name="UNKNOWN" package="" skipped="0" tests="0" time="0.045" timestamp="2026-12-21T13:55:00">
+    <properties>
+      <property name="ant.library.dir" value="C:\BarIlan\apache-ant-1.10.18\lib" />
+      <property name="ant.file.type" value="file" />
+      <property name="checkstyle.config.biuoop.test" value="C:\BarIlan\Assignment3/checkstyle/biuoop-test.xml" />
+      <property name="java.specification.version" value="27" />
+      <property name="ant.project.name" value="Assignment5" />
+      <property name="checkstyle.config.dir" value="C:\BarIlan\Assignment3/checkstyle" />
+      <property name="lib.compile.dir" value="C:\BarIlan\Assignment3/lib/compile" />
+      <property name="sun.cpu.isalist" value="amd64" />
+      <property name="lib.runtime.dir" value="C:\BarIlan\Assignment3/lib/runtime" />
+      <property name="sun.jnu.encoding" value="Cp1255" />
+      <property name="java.class.path" value="C:\BarIlan\apache-ant-1.10.18\lib\ant-launcher.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-antlr.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-bcel.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-bsf.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-log4j.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-oro.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-regexp.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-resolver.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-xalan2.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-commons-logging.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-commons-net.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-imageio.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jai.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jakartamail.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-javamail.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jdepend.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jmf.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jsch.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-junit.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-junit4.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-junitlauncher.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-launcher.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-netrexx.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-swing.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-testutil.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-xz.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant.jar" />
+      <property name="java.vm.vendor" value="Eclipse Adoptium" />
+      <property name="sun.arch.data.model" value="64" />
+      <property name="user.variant" value="" />
+      <property name="java.vendor.url" value="https://adoptium.net/" />
+      <property name="java.vm.specification.version" value="27" />
+      <property name="os.name" value="Windows 11" />
+      <property name="output.reports.dir" value="C:\BarIlan\Assignment3/build/test-reports" />
+      <property name="sun.java.launcher" value="SUN_STANDARD" />
+      <property name="user.country" value="IL" />
+      <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin" />
+      <property name="output.dir" value="C:\BarIlan\Assignment3/build" />
+      <property name="sun.java.command" value="org.apache.tools.ant.launch.Launcher test" />
+      <property name="junitreport.style.dir" value="C:\BarIlan\Assignment3/ant" />
+      <property name="jdk.debug" value="release" />
+      <property name="main.class" value="Main" />
+      <property name="sun.cpu.endian" value="little" />
+      <property name="test.dir" value="C:\BarIlan\Assignment3/test" />
+      <property name="output.production.dir" value="C:\BarIlan\Assignment3/build/production" />
+      <property name="user.home" value="C:\Users\shake" />
+      <property name="user.language" value="he" />
+      <property name="java.specification.vendor" value="Oracle Corporation" />
+      <property name="java.version.date" value="2026-09-15" />
+      <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot" />
+      <property name="basedir" value="C:\BarIlan\Assignment3" />
+      <property name="file.separator" value="\" />
+      <property name="java.vm.compressedOopsMode" value="Zero based" />
+      <property name="line.separator" value=" " />
+      <property name="ant.java.version" value="27" />
+      <property name="java.specification.name" value="Java Platform API Specification" />
+      <property name="java.vm.specification.vendor" value="Oracle Corporation" />
+      <property name="output.test.dir" value="C:\BarIlan\Assignment3/build/test" />
+      <property name="ant.file.Assignment5" value="C:\BarIlan\Assignment3\build.xml" />
+      <property name="user.script" value="" />
+      <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers" />
+      <property name="lib.test.dir" value="C:\BarIlan\Assignment3/lib/test" />
+      <property name="checkstyle.config.biuoop" value="C:\BarIlan\Assignment3/checkstyle/biuoop.xml" />
+      <property name="java.runtime.version" value="27+35" />
+      <property name="dist.jar" value="C:\BarIlan\Assignment3/build/dist/Assignment5-all.jar" />
+      <property name="user.name" value="shake" />
+      <property name="ant.file" value="C:\BarIlan\Assignment3\build.xml" />
+      <property name="stdout.encoding" value="cp862" />
+      <property name="path.separator" value=";" />
+      <property name="os.version" value="10.0" />
+      <property name="java.runtime.name" value="OpenJDK Runtime Environment" />
+      <property name="file.encoding" value="UTF-8" />
+      <property name="ant.project.invoked-targets" value="test" />
+      <property name="output.dist.dir" value="C:\BarIlan\Assignment3/build/dist" />
+      <property name="java.vm.name" value="OpenJDK 64-Bit Server VM" />
+      <property name="java.vendor.version" value="Temurin-27+35" />
+      <property name="ant.core.lib" value="C:\BarIlan\apache-ant-1.10.18\lib\ant.jar" />
+      <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues" />
+      <property name="java.io.tmpdir" value="C:\Users\shake\AppData\Local\Temp\" />
+      <property name="java.version" value="27" />
+      <property name="user.dir" value="C:\BarIlan\Assignment3" />
+      <property name="os.arch" value="amd64" />
+      <property name="java.vm.specification.name" value="Java Virtual Machine Specification" />
+      <property name="ant.home" value="C:\BarIlan\apache-ant-1.10.18" />
+      <property name="lib.dir" value="C:\BarIlan\Assignment3/lib" />
+      <property name="sun.os.patch.level" value="" />
+      <property name="lib.checkstyle.dir" value="C:\BarIlan\Assignment3/lib/checkstyle" />
+      <property name="native.encoding" value="Cp1255" />
+      <property name="ant.version" value="Apache Ant(TM) version 1.10.18 compiled on September 3 2026" />
+      <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Windows\system32;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\Docker\Docker\resources\bin;C:\Users\shake\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\shake\AppData\Local\Programs\Python\Python312\;C:\Users\shake\AppData\Local\Programs\Python\Launcher\;C:\Users\shake\AppData\Local\Microsoft\WindowsApps;C:\Users\shake\AppData\Local\GitHubDesktop\bin;C:\Users\shake\AppData\Roaming\npm;C:\BarIlan\apache-ant-1.10.18\bin;C:\BarIlan\IntelliJ IDEA 2026.2.3\bin;;." />
+      <property name="min.java.version" value="17" />
+      <property name="java.vm.info" value="mixed mode, sharing" />
+      <property name="java.vendor" value="Eclipse Adoptium" />
+      <property name="stderr.encoding" value="cp862" />
+      <property name="java.vm.version" value="27+35" />
+      <property name="stdin.encoding" value="cp862" />
+      <property name="app.java.version" value="27" />
+      <property name="sun.io.unicode.encoding" value="UnicodeLittle" />
+      <property name="ant.file.type.Assignment5" value="file" />
+      <property name="java.class.version" value="71.0" />
+      <property name="src.dir" value="C:\BarIlan\Assignment3/src" />
+      <property name="ant.project.default-target" value="run" />
+    </properties>
+  </testsuite>
+  <testsuite aborted="0" failures="0" id="1" name="UNKNOWN" package="" skipped="0" tests="0" time="0.0" timestamp="2026-12-21T13:55:01">
+    <properties>
+      <property name="ant.library.dir" value="C:\BarIlan\apache-ant-1.10.18\lib" />
+      <property name="ant.file.type" value="file" />
+      <property name="checkstyle.config.biuoop.test" value="C:\BarIlan\Assignment3/checkstyle/biuoop-test.xml" />
+      <property name="java.specification.version" value="27" />
+      <property name="ant.project.name" value="Assignment5" />
+      <property name="checkstyle.config.dir" value="C:\BarIlan\Assignment3/checkstyle" />
+      <property name="lib.compile.dir" value="C:\BarIlan\Assignment3/lib/compile" />
+      <property name="sun.cpu.isalist" value="amd64" />
+      <property name="lib.runtime.dir" value="C:\BarIlan\Assignment3/lib/runtime" />
+      <property name="sun.jnu.encoding" value="Cp1255" />
+      <property name="java.class.path" value="C:\BarIlan\apache-ant-1.10.18\lib\ant-launcher.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-antlr.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-bcel.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-bsf.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-log4j.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-oro.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-regexp.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-resolver.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-xalan2.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-commons-logging.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-commons-net.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-imageio.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jai.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jakartamail.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-javamail.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jdepend.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jmf.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jsch.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-junit.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-junit4.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-junitlauncher.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-launcher.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-netrexx.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-swing.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-testutil.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-xz.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant.jar" />
+      <property name="java.vm.vendor" value="Eclipse Adoptium" />
+      <property name="sun.arch.data.model" value="64" />
+      <property name="user.variant" value="" />
+      <property name="java.vendor.url" value="https://adoptium.net/" />
+      <property name="java.vm.specification.version" value="27" />
+      <property name="os.name" value="Windows 11" />
+      <property name="output.reports.dir" value="C:\BarIlan\Assignment3/build/test-reports" />
+      <property name="sun.java.launcher" value="SUN_STANDARD" />
+      <property name="user.country" value="IL" />
+      <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin" />
+      <property name="output.dir" value="C:\BarIlan\Assignment3/build" />
+      <property name="sun.java.command" value="org.apache.tools.ant.launch.Launcher test" />
+      <property name="junitreport.style.dir" value="C:\BarIlan\Assignment3/ant" />
+      <property name="jdk.debug" value="release" />
+      <property name="main.class" value="Main" />
+      <property name="sun.cpu.endian" value="little" />
+      <property name="test.dir" value="C:\BarIlan\Assignment3/test" />
+      <property name="output.production.dir" value="C:\BarIlan\Assignment3/build/production" />
+      <property name="user.home" value="C:\Users\shake" />
+      <property name="user.language" value="he" />
+      <property name="java.specification.vendor" value="Oracle Corporation" />
+      <property name="java.version.date" value="2026-09-15" />
+      <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot" />
+      <property name="basedir" value="C:\BarIlan\Assignment3" />
+      <property name="file.separator" value="\" />
+      <property name="java.vm.compressedOopsMode" value="Zero based" />
+      <property name="line.separator" value=" " />
+      <property name="ant.java.version" value="27" />
+      <property name="java.specification.name" value="Java Platform API Specification" />
+      <property name="java.vm.specification.vendor" value="Oracle Corporation" />
+      <property name="output.test.dir" value="C:\BarIlan\Assignment3/build/test" />
+      <property name="ant.file.Assignment5" value="C:\BarIlan\Assignment3\build.xml" />
+      <property name="user.script" value="" />
+      <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers" />
+      <property name="lib.test.dir" value="C:\BarIlan\Assignment3/lib/test" />
+      <property name="checkstyle.config.biuoop" value="C:\BarIlan\Assignment3/checkstyle/biuoop.xml" />
+      <property name="java.runtime.version" value="27+35" />
+      <property name="dist.jar" value="C:\BarIlan\Assignment3/build/dist/Assignment5-all.jar" />
+      <property name="user.name" value="shake" />
+      <property name="ant.file" value="C:\BarIlan\Assignment3\build.xml" />
+      <property name="stdout.encoding" value="cp862" />
+      <property name="path.separator" value=";" />
+      <property name="os.version" value="10.0" />
+      <property name="java.runtime.name" value="OpenJDK Runtime Environment" />
+      <property name="file.encoding" value="UTF-8" />
+      <property name="ant.project.invoked-targets" value="test" />
+      <property name="output.dist.dir" value="C:\BarIlan\Assignment3/build/dist" />
+      <property name="java.vm.name" value="OpenJDK 64-Bit Server VM" />
+      <property name="java.vendor.version" value="Temurin-27+35" />
+      <property name="ant.core.lib" value="C:\BarIlan\apache-ant-1.10.18\lib\ant.jar" />
+      <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues" />
+      <property name="java.io.tmpdir" value="C:\Users\shake\AppData\Local\Temp\" />
+      <property name="java.version" value="27" />
+      <property name="user.dir" value="C:\BarIlan\Assignment3" />
+      <property name="os.arch" value="amd64" />
+      <property name="java.vm.specification.name" value="Java Virtual Machine Specification" />
+      <property name="ant.home" value="C:\BarIlan\apache-ant-1.10.18" />
+      <property name="lib.dir" value="C:\BarIlan\Assignment3/lib" />
+      <property name="sun.os.patch.level" value="" />
+      <property name="lib.checkstyle.dir" value="C:\BarIlan\Assignment3/lib/checkstyle" />
+      <property name="native.encoding" value="Cp1255" />
+      <property name="ant.version" value="Apache Ant(TM) version 1.10.18 compiled on September 3 2026" />
+      <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Windows\system32;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\Docker\Docker\resources\bin;C:\Users\shake\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\shake\AppData\Local\Programs\Python\Python312\;C:\Users\shake\AppData\Local\Programs\Python\Launcher\;C:\Users\shake\AppData\Local\Microsoft\WindowsApps;C:\Users\shake\AppData\Local\GitHubDesktop\bin;C:\Users\shake\AppData\Roaming\npm;C:\BarIlan\apache-ant-1.10.18\bin;C:\BarIlan\IntelliJ IDEA 2026.2.3\bin;;." />
+      <property name="min.java.version" value="17" />
+      <property name="java.vm.info" value="mixed mode, sharing" />
+      <property name="java.vendor" value="Eclipse Adoptium" />
+      <property name="stderr.encoding" value="cp862" />
+      <property name="java.vm.version" value="27+35" />
+      <property name="stdin.encoding" value="cp862" />
+      <property name="app.java.version" value="27" />
+      <property name="sun.io.unicode.encoding" value="UnicodeLittle" />
+      <property name="ant.file.type.Assignment5" value="file" />
+      <property name="java.class.version" value="71.0" />
+      <property name="src.dir" value="C:\BarIlan\Assignment3/src" />
+      <property name="ant.project.default-target" value="run" />
+    </properties>
+  </testsuite>
+  <testsuite aborted="0" failures="0" id="2" name="UNKNOWN" package="" skipped="0" tests="0" time="0.001" timestamp="2026-12-21T13:55:01">
+    <properties>
+      <property name="ant.library.dir" value="C:\BarIlan\apache-ant-1.10.18\lib" />
+      <property name="ant.file.type" value="file" />
+      <property name="checkstyle.config.biuoop.test" value="C:\BarIlan\Assignment3/checkstyle/biuoop-test.xml" />
+      <property name="java.specification.version" value="27" />
+      <property name="ant.project.name" value="Assignment5" />
+      <property name="checkstyle.config.dir" value="C:\BarIlan\Assignment3/checkstyle" />
+      <property name="lib.compile.dir" value="C:\BarIlan\Assignment3/lib/compile" />
+      <property name="sun.cpu.isalist" value="amd64" />
+      <property name="lib.runtime.dir" value="C:\BarIlan\Assignment3/lib/runtime" />
+      <property name="sun.jnu.encoding" value="Cp1255" />
+      <property name="java.class.path" value="C:\BarIlan\apache-ant-1.10.18\lib\ant-launcher.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-antlr.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-bcel.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-bsf.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-log4j.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-oro.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-regexp.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-resolver.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-xalan2.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-commons-logging.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-commons-net.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-imageio.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jai.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jakartamail.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-javamail.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jdepend.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jmf.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jsch.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-junit.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-junit4.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-junitlauncher.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-launcher.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-netrexx.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-swing.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-testutil.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-xz.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant.jar" />
+      <property name="java.vm.vendor" value="Eclipse Adoptium" />
+      <property name="sun.arch.data.model" value="64" />
+      <property name="user.variant" value="" />
+      <property name="java.vendor.url" value="https://adoptium.net/" />
+      <property name="java.vm.specification.version" value="27" />
+      <property name="os.name" value="Windows 11" />
+      <property name="output.reports.dir" value="C:\BarIlan\Assignment3/build/test-reports" />
+      <property name="sun.java.launcher" value="SUN_STANDARD" />
+      <property name="user.country" value="IL" />
+      <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin" />
+      <property name="output.dir" value="C:\BarIlan\Assignment3/build" />
+      <property name="sun.java.command" value="org.apache.tools.ant.launch.Launcher test" />
+      <property name="junitreport.style.dir" value="C:\BarIlan\Assignment3/ant" />
+      <property name="jdk.debug" value="release" />
+      <property name="main.class" value="Main" />
+      <property name="sun.cpu.endian" value="little" />
+      <property name="test.dir" value="C:\BarIlan\Assignment3/test" />
+      <property name="output.production.dir" value="C:\BarIlan\Assignment3/build/production" />
+      <property name="user.home" value="C:\Users\shake" />
+      <property name="user.language" value="he" />
+      <property name="java.specification.vendor" value="Oracle Corporation" />
+      <property name="java.version.date" value="2026-09-15" />
+      <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot" />
+      <property name="basedir" value="C:\BarIlan\Assignment3" />
+      <property name="file.separator" value="\" />
+      <property name="java.vm.compressedOopsMode" value="Zero based" />
+      <property name="line.separator" value=" " />
+      <property name="ant.java.version" value="27" />
+      <property name="java.specification.name" value="Java Platform API Specification" />
+      <property name="java.vm.specification.vendor" value="Oracle Corporation" />
+      <property name="output.test.dir" value="C:\BarIlan\Assignment3/build/test" />
+      <property name="ant.file.Assignment5" value="C:\BarIlan\Assignment3\build.xml" />
+      <property name="user.script" value="" />
+      <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers" />
+      <property name="lib.test.dir" value="C:\BarIlan\Assignment3/lib/test" />
+      <property name="checkstyle.config.biuoop" value="C:\BarIlan\Assignment3/checkstyle/biuoop.xml" />
+      <property name="java.runtime.version" value="27+35" />
+      <property name="dist.jar" value="C:\BarIlan\Assignment3/build/dist/Assignment5-all.jar" />
+      <property name="user.name" value="shake" />
+      <property name="ant.file" value="C:\BarIlan\Assignment3\build.xml" />
+      <property name="stdout.encoding" value="cp862" />
+      <property name="path.separator" value=";" />
+      <property name="os.version" value="10.0" />
+      <property name="java.runtime.name" value="OpenJDK Runtime Environment" />
+      <property name="file.encoding" value="UTF-8" />
+      <property name="ant.project.invoked-targets" value="test" />
+      <property name="output.dist.dir" value="C:\BarIlan\Assignment3/build/dist" />
+      <property name="java.vm.name" value="OpenJDK 64-Bit Server VM" />
+      <property name="java.vendor.version" value="Temurin-27+35" />
+      <property name="ant.core.lib" value="C:\BarIlan\apache-ant-1.10.18\lib\ant.jar" />
+      <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues" />
+      <property name="java.io.tmpdir" value="C:\Users\shake\AppData\Local\Temp\" />
+      <property name="java.version" value="27" />
+      <property name="user.dir" value="C:\BarIlan\Assignment3" />
+      <property name="os.arch" value="amd64" />
+      <property name="java.vm.specification.name" value="Java Virtual Machine Specification" />
+      <property name="ant.home" value="C:\BarIlan\apache-ant-1.10.18" />
+      <property name="lib.dir" value="C:\BarIlan\Assignment3/lib" />
+      <property name="sun.os.patch.level" value="" />
+      <property name="lib.checkstyle.dir" value="C:\BarIlan\Assignment3/lib/checkstyle" />
+      <property name="native.encoding" value="Cp1255" />
+      <property name="ant.version" value="Apache Ant(TM) version 1.10.18 compiled on September 3 2026" />
+      <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Windows\system32;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\Docker\Docker\resources\bin;C:\Users\shake\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\shake\AppData\Local\Programs\Python\Python312\;C:\Users\shake\AppData\Local\Programs\Python\Launcher\;C:\Users\shake\AppData\Local\Microsoft\WindowsApps;C:\Users\shake\AppData\Local\GitHubDesktop\bin;C:\Users\shake\AppData\Roaming\npm;C:\BarIlan\apache-ant-1.10.18\bin;C:\BarIlan\IntelliJ IDEA 2026.2.3\bin;;." />
+      <property name="min.java.version" value="17" />
+      <property name="java.vm.info" value="mixed mode, sharing" />
+      <property name="java.vendor" value="Eclipse Adoptium" />
+      <property name="stderr.encoding" value="cp862" />
+      <property name="java.vm.version" value="27+35" />
+      <property name="stdin.encoding" value="cp862" />
+      <property name="app.java.version" value="27" />
+      <property name="sun.io.unicode.encoding" value="UnicodeLittle" />
+      <property name="ant.file.type.Assignment5" value="file" />
+      <property name="java.class.version" value="71.0" />
+      <property name="src.dir" value="C:\BarIlan\Assignment3/src" />
+      <property name="ant.project.default-target" value="run" />
+    </properties>
+    <system-out>error at LeadPipeInputStream.read():  Pipe closed
+error at LeadPipeInputStream.read():  Pipe closed
+</system-out>
+  </testsuite>
+  <testsuite aborted="0" failures="0" id="3" name="UNKNOWN" package="" skipped="0" tests="0" time="0.001" timestamp="2026-12-21T13:55:01">
+    <properties>
+      <property name="ant.library.dir" value="C:\BarIlan\apache-ant-1.10.18\lib" />
+      <property name="ant.file.type" value="file" />
+      <property name="checkstyle.config.biuoop.test" value="C:\BarIlan\Assignment3/checkstyle/biuoop-test.xml" />
+      <property name="java.specification.version" value="27" />
+      <property name="ant.project.name" value="Assignment5" />
+      <property name="checkstyle.config.dir" value="C:\BarIlan\Assignment3/checkstyle" />
+      <property name="lib.compile.dir" value="C:\BarIlan\Assignment3/lib/compile" />
+      <property name="sun.cpu.isalist" value="amd64" />
+      <property name="lib.runtime.dir" value="C:\BarIlan\Assignment3/lib/runtime" />
+      <property name="sun.jnu.encoding" value="Cp1255" />
+      <property name="java.class.path" value="C:\BarIlan\apache-ant-1.10.18\lib\ant-launcher.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-antlr.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-bcel.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-bsf.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-log4j.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-oro.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-regexp.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-resolver.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-xalan2.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-commons-logging.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-commons-net.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-imageio.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jai.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jakartamail.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-javamail.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jdepend.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jmf.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jsch.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-junit.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-junit4.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-junitlauncher.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-launcher.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-netrexx.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-swing.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-testutil.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-xz.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant.jar" />
+      <property name="java.vm.vendor" value="Eclipse Adoptium" />
+      <property name="sun.arch.data.model" value="64" />
+      <property name="user.variant" value="" />
+      <property name="java.vendor.url" value="https://adoptium.net/" />
+      <property name="java.vm.specification.version" value="27" />
+      <property name="os.name" value="Windows 11" />
+      <property name="output.reports.dir" value="C:\BarIlan\Assignment3/build/test-reports" />
+      <property name="sun.java.launcher" value="SUN_STANDARD" />
+      <property name="user.country" value="IL" />
+      <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin" />
+      <property name="output.dir" value="C:\BarIlan\Assignment3/build" />
+      <property name="sun.java.command" value="org.apache.tools.ant.launch.Launcher test" />
+      <property name="junitreport.style.dir" value="C:\BarIlan\Assignment3/ant" />
+      <property name="jdk.debug" value="release" />
+      <property name="main.class" value="Main" />
+      <property name="sun.cpu.endian" value="little" />
+      <property name="test.dir" value="C:\BarIlan\Assignment3/test" />
+      <property name="output.production.dir" value="C:\BarIlan\Assignment3/build/production" />
+      <property name="user.home" value="C:\Users\shake" />
+      <property name="user.language" value="he" />
+      <property name="java.specification.vendor" value="Oracle Corporation" />
+      <property name="java.version.date" value="2026-09-15" />
+      <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot" />
+      <property name="basedir" value="C:\BarIlan\Assignment3" />
+      <property name="file.separator" value="\" />
+      <property name="java.vm.compressedOopsMode" value="Zero based" />
+      <property name="line.separator" value=" " />
+      <property name="ant.java.version" value="27" />
+      <property name="java.specification.name" value="Java Platform API Specification" />
+      <property name="java.vm.specification.vendor" value="Oracle Corporation" />
+      <property name="output.test.dir" value="C:\BarIlan\Assignment3/build/test" />
+      <property name="ant.file.Assignment5" value="C:\BarIlan\Assignment3\build.xml" />
+      <property name="user.script" value="" />
+      <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers" />
+      <property name="lib.test.dir" value="C:\BarIlan\Assignment3/lib/test" />
+      <property name="checkstyle.config.biuoop" value="C:\BarIlan\Assignment3/checkstyle/biuoop.xml" />
+      <property name="java.runtime.version" value="27+35" />
+      <property name="dist.jar" value="C:\BarIlan\Assignment3/build/dist/Assignment5-all.jar" />
+      <property name="user.name" value="shake" />
+      <property name="ant.file" value="C:\BarIlan\Assignment3\build.xml" />
+      <property name="stdout.encoding" value="cp862" />
+      <property name="path.separator" value=";" />
+      <property name="os.version" value="10.0" />
+      <property name="java.runtime.name" value="OpenJDK Runtime Environment" />
+      <property name="file.encoding" value="UTF-8" />
+      <property name="ant.project.invoked-targets" value="test" />
+      <property name="output.dist.dir" value="C:\BarIlan\Assignment3/build/dist" />
+      <property name="java.vm.name" value="OpenJDK 64-Bit Server VM" />
+      <property name="java.vendor.version" value="Temurin-27+35" />
+      <property name="ant.core.lib" value="C:\BarIlan\apache-ant-1.10.18\lib\ant.jar" />
+      <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues" />
+      <property name="java.io.tmpdir" value="C:\Users\shake\AppData\Local\Temp\" />
+      <property name="java.version" value="27" />
+      <property name="user.dir" value="C:\BarIlan\Assignment3" />
+      <property name="os.arch" value="amd64" />
+      <property name="java.vm.specification.name" value="Java Virtual Machine Specification" />
+      <property name="ant.home" value="C:\BarIlan\apache-ant-1.10.18" />
+      <property name="lib.dir" value="C:\BarIlan\Assignment3/lib" />
+      <property name="sun.os.patch.level" value="" />
+      <property name="lib.checkstyle.dir" value="C:\BarIlan\Assignment3/lib/checkstyle" />
+      <property name="native.encoding" value="Cp1255" />
+      <property name="ant.version" value="Apache Ant(TM) version 1.10.18 compiled on September 3 2026" />
+      <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Windows\system32;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\Docker\Docker\resources\bin;C:\Users\shake\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\shake\AppData\Local\Programs\Python\Python312\;C:\Users\shake\AppData\Local\Programs\Python\Launcher\;C:\Users\shake\AppData\Local\Microsoft\WindowsApps;C:\Users\shake\AppData\Local\GitHubDesktop\bin;C:\Users\shake\AppData\Roaming\npm;C:\BarIlan\apache-ant-1.10.18\bin;C:\BarIlan\IntelliJ IDEA 2026.2.3\bin;;." />
+      <property name="min.java.version" value="17" />
+      <property name="java.vm.info" value="mixed mode, sharing" />
+      <property name="java.vendor" value="Eclipse Adoptium" />
+      <property name="stderr.encoding" value="cp862" />
+      <property name="java.vm.version" value="27+35" />
+      <property name="stdin.encoding" value="cp862" />
+      <property name="app.java.version" value="27" />
+      <property name="sun.io.unicode.encoding" value="UnicodeLittle" />
+      <property name="ant.file.type.Assignment5" value="file" />
+      <property name="java.class.version" value="71.0" />
+      <property name="src.dir" value="C:\BarIlan\Assignment3/src" />
+      <property name="ant.project.default-target" value="run" />
+    </properties>
+  </testsuite>
+  <testsuite aborted="0" failures="0" id="4" name="UNKNOWN" package="" skipped="0" tests="0" time="0.001" timestamp="2026-12-21T13:55:01">
+    <properties>
+      <property name="ant.library.dir" value="C:\BarIlan\apache-ant-1.10.18\lib" />
+      <property name="ant.file.type" value="file" />
+      <property name="checkstyle.config.biuoop.test" value="C:\BarIlan\Assignment3/checkstyle/biuoop-test.xml" />
+      <property name="java.specification.version" value="27" />
+      <property name="ant.project.name" value="Assignment5" />
+      <property name="checkstyle.config.dir" value="C:\BarIlan\Assignment3/checkstyle" />
+      <property name="lib.compile.dir" value="C:\BarIlan\Assignment3/lib/compile" />
+      <property name="sun.cpu.isalist" value="amd64" />
+      <property name="lib.runtime.dir" value="C:\BarIlan\Assignment3/lib/runtime" />
+      <property name="sun.jnu.encoding" value="Cp1255" />
+      <property name="java.class.path" value="C:\BarIlan\apache-ant-1.10.18\lib\ant-launcher.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-antlr.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-bcel.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-bsf.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-log4j.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-oro.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-regexp.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-resolver.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-xalan2.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-commons-logging.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-commons-net.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-imageio.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jai.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jakartamail.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-javamail.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jdepend.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jmf.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jsch.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-junit.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-junit4.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-junitlauncher.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-launcher.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-netrexx.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-swing.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-testutil.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-xz.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant.jar" />
+      <property name="java.vm.vendor" value="Eclipse Adoptium" />
+      <property name="sun.arch.data.model" value="64" />
+      <property name="user.variant" value="" />
+      <property name="java.vendor.url" value="https://adoptium.net/" />
+      <property name="java.vm.specification.version" value="27" />
+      <property name="os.name" value="Windows 11" />
+      <property name="output.reports.dir" value="C:\BarIlan\Assignment3/build/test-reports" />
+      <property name="sun.java.launcher" value="SUN_STANDARD" />
+      <property name="user.country" value="IL" />
+      <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin" />
+      <property name="output.dir" value="C:\BarIlan\Assignment3/build" />
+      <property name="sun.java.command" value="org.apache.tools.ant.launch.Launcher test" />
+      <property name="junitreport.style.dir" value="C:\BarIlan\Assignment3/ant" />
+      <property name="jdk.debug" value="release" />
+      <property name="main.class" value="Main" />
+      <property name="sun.cpu.endian" value="little" />
+      <property name="test.dir" value="C:\BarIlan\Assignment3/test" />
+      <property name="output.production.dir" value="C:\BarIlan\Assignment3/build/production" />
+      <property name="user.home" value="C:\Users\shake" />
+      <property name="user.language" value="he" />
+      <property name="java.specification.vendor" value="Oracle Corporation" />
+      <property name="java.version.date" value="2026-09-15" />
+      <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot" />
+      <property name="basedir" value="C:\BarIlan\Assignment3" />
+      <property name="file.separator" value="\" />
+      <property name="java.vm.compressedOopsMode" value="Zero based" />
+      <property name="line.separator" value=" " />
+      <property name="ant.java.version" value="27" />
+      <property name="java.specification.name" value="Java Platform API Specification" />
+      <property name="java.vm.specification.vendor" value="Oracle Corporation" />
+      <property name="output.test.dir" value="C:\BarIlan\Assignment3/build/test" />
+      <property name="ant.file.Assignment5" value="C:\BarIlan\Assignment3\build.xml" />
+      <property name="user.script" value="" />
+      <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers" />
+      <property name="lib.test.dir" value="C:\BarIlan\Assignment3/lib/test" />
+      <property name="checkstyle.config.biuoop" value="C:\BarIlan\Assignment3/checkstyle/biuoop.xml" />
+      <property name="java.runtime.version" value="27+35" />
+      <property name="dist.jar" value="C:\BarIlan\Assignment3/build/dist/Assignment5-all.jar" />
+      <property name="user.name" value="shake" />
+      <property name="ant.file" value="C:\BarIlan\Assignment3\build.xml" />
+      <property name="stdout.encoding" value="cp862" />
+      <property name="path.separator" value=";" />
+      <property name="os.version" value="10.0" />
+      <property name="java.runtime.name" value="OpenJDK Runtime Environment" />
+      <property name="file.encoding" value="UTF-8" />
+      <property name="ant.project.invoked-targets" value="test" />
+      <property name="output.dist.dir" value="C:\BarIlan\Assignment3/build/dist" />
+      <property name="java.vm.name" value="OpenJDK 64-Bit Server VM" />
+      <property name="java.vendor.version" value="Temurin-27+35" />
+      <property name="ant.core.lib" value="C:\BarIlan\apache-ant-1.10.18\lib\ant.jar" />
+      <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues" />
+      <property name="java.io.tmpdir" value="C:\Users\shake\AppData\Local\Temp\" />
+      <property name="java.version" value="27" />
+      <property name="user.dir" value="C:\BarIlan\Assignment3" />
+      <property name="os.arch" value="amd64" />
+      <property name="java.vm.specification.name" value="Java Virtual Machine Specification" />
+      <property name="ant.home" value="C:\BarIlan\apache-ant-1.10.18" />
+      <property name="lib.dir" value="C:\BarIlan\Assignment3/lib" />
+      <property name="sun.os.patch.level" value="" />
+      <property name="lib.checkstyle.dir" value="C:\BarIlan\Assignment3/lib/checkstyle" />
+      <property name="native.encoding" value="Cp1255" />
+      <property name="ant.version" value="Apache Ant(TM) version 1.10.18 compiled on September 3 2026" />
+      <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Windows\system32;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\Docker\Docker\resources\bin;C:\Users\shake\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\shake\AppData\Local\Programs\Python\Python312\;C:\Users\shake\AppData\Local\Programs\Python\Launcher\;C:\Users\shake\AppData\Local\Microsoft\WindowsApps;C:\Users\shake\AppData\Local\GitHubDesktop\bin;C:\Users\shake\AppData\Roaming\npm;C:\BarIlan\apache-ant-1.10.18\bin;C:\BarIlan\IntelliJ IDEA 2026.2.3\bin;;." />
+      <property name="min.java.version" value="17" />
+      <property name="java.vm.info" value="mixed mode, sharing" />
+      <property name="java.vendor" value="Eclipse Adoptium" />
+      <property name="stderr.encoding" value="cp862" />
+      <property name="java.vm.version" value="27+35" />
+      <property name="stdin.encoding" value="cp862" />
+      <property name="app.java.version" value="27" />
+      <property name="sun.io.unicode.encoding" value="UnicodeLittle" />
+      <property name="ant.file.type.Assignment5" value="file" />
+      <property name="java.class.version" value="71.0" />
+      <property name="src.dir" value="C:\BarIlan\Assignment3/src" />
+      <property name="ant.project.default-target" value="run" />
+    </properties>
+  </testsuite>
+  <testsuite aborted="0" failures="0" id="5" name="UNKNOWN" package="" skipped="0" tests="0" time="0.0" timestamp="2026-12-21T13:55:01">
+    <properties>
+      <property name="ant.library.dir" value="C:\BarIlan\apache-ant-1.10.18\lib" />
+      <property name="ant.file.type" value="file" />
+      <property name="checkstyle.config.biuoop.test" value="C:\BarIlan\Assignment3/checkstyle/biuoop-test.xml" />
+      <property name="java.specification.version" value="27" />
+      <property name="ant.project.name" value="Assignment5" />
+      <property name="checkstyle.config.dir" value="C:\BarIlan\Assignment3/checkstyle" />
+      <property name="lib.compile.dir" value="C:\BarIlan\Assignment3/lib/compile" />
+      <property name="sun.cpu.isalist" value="amd64" />
+      <property name="lib.runtime.dir" value="C:\BarIlan\Assignment3/lib/runtime" />
+      <property name="sun.jnu.encoding" value="Cp1255" />
+      <property name="java.class.path" value="C:\BarIlan\apache-ant-1.10.18\lib\ant-launcher.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-antlr.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-bcel.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-bsf.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-log4j.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-oro.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-regexp.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-resolver.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-xalan2.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-commons-logging.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-commons-net.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-imageio.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jai.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jakartamail.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-javamail.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jdepend.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jmf.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jsch.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-junit.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-junit4.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-junitlauncher.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-launcher.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-netrexx.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-swing.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-testutil.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-xz.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant.jar" />
+      <property name="java.vm.vendor" value="Eclipse Adoptium" />
+      <property name="sun.arch.data.model" value="64" />
+      <property name="user.variant" value="" />
+      <property name="java.vendor.url" value="https://adoptium.net/" />
+      <property name="java.vm.specification.version" value="27" />
+      <property name="os.name" value="Windows 11" />
+      <property name="output.reports.dir" value="C:\BarIlan\Assignment3/build/test-reports" />
+      <property name="sun.java.launcher" value="SUN_STANDARD" />
+      <property name="user.country" value="IL" />
+      <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin" />
+      <property name="output.dir" value="C:\BarIlan\Assignment3/build" />
+      <property name="sun.java.command" value="org.apache.tools.ant.launch.Launcher test" />
+      <property name="junitreport.style.dir" value="C:\BarIlan\Assignment3/ant" />
+      <property name="jdk.debug" value="release" />
+      <property name="main.class" value="Main" />
+      <property name="sun.cpu.endian" value="little" />
+      <property name="test.dir" value="C:\BarIlan\Assignment3/test" />
+      <property name="output.production.dir" value="C:\BarIlan\Assignment3/build/production" />
+      <property name="user.home" value="C:\Users\shake" />
+      <property name="user.language" value="he" />
+      <property name="java.specification.vendor" value="Oracle Corporation" />
+      <property name="java.version.date" value="2026-09-15" />
+      <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot" />
+      <property name="basedir" value="C:\BarIlan\Assignment3" />
+      <property name="file.separator" value="\" />
+      <property name="java.vm.compressedOopsMode" value="Zero based" />
+      <property name="line.separator" value=" " />
+      <property name="ant.java.version" value="27" />
+      <property name="java.specification.name" value="Java Platform API Specification" />
+      <property name="java.vm.specification.vendor" value="Oracle Corporation" />
+      <property name="output.test.dir" value="C:\BarIlan\Assignment3/build/test" />
+      <property name="ant.file.Assignment5" value="C:\BarIlan\Assignment3\build.xml" />
+      <property name="user.script" value="" />
+      <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers" />
+      <property name="lib.test.dir" value="C:\BarIlan\Assignment3/lib/test" />
+      <property name="checkstyle.config.biuoop" value="C:\BarIlan\Assignment3/checkstyle/biuoop.xml" />
+      <property name="java.runtime.version" value="27+35" />
+      <property name="dist.jar" value="C:\BarIlan\Assignment3/build/dist/Assignment5-all.jar" />
+      <property name="user.name" value="shake" />
+      <property name="ant.file" value="C:\BarIlan\Assignment3\build.xml" />
+      <property name="stdout.encoding" value="cp862" />
+      <property name="path.separator" value=";" />
+      <property name="os.version" value="10.0" />
+      <property name="java.runtime.name" value="OpenJDK Runtime Environment" />
+      <property name="file.encoding" value="UTF-8" />
+      <property name="ant.project.invoked-targets" value="test" />
+      <property name="output.dist.dir" value="C:\BarIlan\Assignment3/build/dist" />
+      <property name="java.vm.name" value="OpenJDK 64-Bit Server VM" />
+      <property name="java.vendor.version" value="Temurin-27+35" />
+      <property name="ant.core.lib" value="C:\BarIlan\apache-ant-1.10.18\lib\ant.jar" />
+      <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues" />
+      <property name="java.io.tmpdir" value="C:\Users\shake\AppData\Local\Temp\" />
+      <property name="java.version" value="27" />
+      <property name="user.dir" value="C:\BarIlan\Assignment3" />
+      <property name="os.arch" value="amd64" />
+      <property name="java.vm.specification.name" value="Java Virtual Machine Specification" />
+      <property name="ant.home" value="C:\BarIlan\apache-ant-1.10.18" />
+      <property name="lib.dir" value="C:\BarIlan\Assignment3/lib" />
+      <property name="sun.os.patch.level" value="" />
+      <property name="lib.checkstyle.dir" value="C:\BarIlan\Assignment3/lib/checkstyle" />
+      <property name="native.encoding" value="Cp1255" />
+      <property name="ant.version" value="Apache Ant(TM) version 1.10.18 compiled on September 3 2026" />
+      <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Windows\system32;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\Docker\Docker\resources\bin;C:\Users\shake\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\shake\AppData\Local\Programs\Python\Python312\;C:\Users\shake\AppData\Local\Programs\Python\Launcher\;C:\Users\shake\AppData\Local\Microsoft\WindowsApps;C:\Users\shake\AppData\Local\GitHubDesktop\bin;C:\Users\shake\AppData\Roaming\npm;C:\BarIlan\apache-ant-1.10.18\bin;C:\BarIlan\IntelliJ IDEA 2026.2.3\bin;;." />
+      <property name="min.java.version" value="17" />
+      <property name="java.vm.info" value="mixed mode, sharing" />
+      <property name="java.vendor" value="Eclipse Adoptium" />
+      <property name="stderr.encoding" value="cp862" />
+      <property name="java.vm.version" value="27+35" />
+      <property name="stdin.encoding" value="cp862" />
+      <property name="app.java.version" value="27" />
+      <property name="sun.io.unicode.encoding" value="UnicodeLittle" />
+      <property name="ant.file.type.Assignment5" value="file" />
+      <property name="java.class.version" value="71.0" />
+      <property name="src.dir" value="C:\BarIlan\Assignment3/src" />
+      <property name="ant.project.default-target" value="run" />
+    </properties>
+  </testsuite>
+  <testsuite aborted="0" failures="0" id="6" name="UNKNOWN" package="" skipped="0" tests="0" time="0.001" timestamp="2026-12-21T13:55:01">
+    <properties>
+      <property name="ant.library.dir" value="C:\BarIlan\apache-ant-1.10.18\lib" />
+      <property name="ant.file.type" value="file" />
+      <property name="checkstyle.config.biuoop.test" value="C:\BarIlan\Assignment3/checkstyle/biuoop-test.xml" />
+      <property name="java.specification.version" value="27" />
+      <property name="ant.project.name" value="Assignment5" />
+      <property name="checkstyle.config.dir" value="C:\BarIlan\Assignment3/checkstyle" />
+      <property name="lib.compile.dir" value="C:\BarIlan\Assignment3/lib/compile" />
+      <property name="sun.cpu.isalist" value="amd64" />
+      <property name="lib.runtime.dir" value="C:\BarIlan\Assignment3/lib/runtime" />
+      <property name="sun.jnu.encoding" value="Cp1255" />
+      <property name="java.class.path" value="C:\BarIlan\apache-ant-1.10.18\lib\ant-launcher.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-antlr.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-bcel.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-bsf.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-log4j.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-oro.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-regexp.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-resolver.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-xalan2.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-commons-logging.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-commons-net.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-imageio.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jai.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jakartamail.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-javamail.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jdepend.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jmf.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jsch.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-junit.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-junit4.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-junitlauncher.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-launcher.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-netrexx.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-swing.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-testutil.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-xz.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant.jar" />
+      <property name="java.vm.vendor" value="Eclipse Adoptium" />
+      <property name="sun.arch.data.model" value="64" />
+      <property name="user.variant" value="" />
+      <property name="java.vendor.url" value="https://adoptium.net/" />
+      <property name="java.vm.specification.version" value="27" />
+      <property name="os.name" value="Windows 11" />
+      <property name="output.reports.dir" value="C:\BarIlan\Assignment3/build/test-reports" />
+      <property name="sun.java.launcher" value="SUN_STANDARD" />
+      <property name="user.country" value="IL" />
+      <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin" />
+      <property name="output.dir" value="C:\BarIlan\Assignment3/build" />
+      <property name="sun.java.command" value="org.apache.tools.ant.launch.Launcher test" />
+      <property name="junitreport.style.dir" value="C:\BarIlan\Assignment3/ant" />
+      <property name="jdk.debug" value="release" />
+      <property name="main.class" value="Main" />
+      <property name="sun.cpu.endian" value="little" />
+      <property name="test.dir" value="C:\BarIlan\Assignment3/test" />
+      <property name="output.production.dir" value="C:\BarIlan\Assignment3/build/production" />
+      <property name="user.home" value="C:\Users\shake" />
+      <property name="user.language" value="he" />
+      <property name="java.specification.vendor" value="Oracle Corporation" />
+      <property name="java.version.date" value="2026-09-15" />
+      <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot" />
+      <property name="basedir" value="C:\BarIlan\Assignment3" />
+      <property name="file.separator" value="\" />
+      <property name="java.vm.compressedOopsMode" value="Zero based" />
+      <property name="line.separator" value=" " />
+      <property name="ant.java.version" value="27" />
+      <property name="java.specification.name" value="Java Platform API Specification" />
+      <property name="java.vm.specification.vendor" value="Oracle Corporation" />
+      <property name="output.test.dir" value="C:\BarIlan\Assignment3/build/test" />
+      <property name="ant.file.Assignment5" value="C:\BarIlan\Assignment3\build.xml" />
+      <property name="user.script" value="" />
+      <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers" />
+      <property name="lib.test.dir" value="C:\BarIlan\Assignment3/lib/test" />
+      <property name="checkstyle.config.biuoop" value="C:\BarIlan\Assignment3/checkstyle/biuoop.xml" />
+      <property name="java.runtime.version" value="27+35" />
+      <property name="dist.jar" value="C:\BarIlan\Assignment3/build/dist/Assignment5-all.jar" />
+      <property name="user.name" value="shake" />
+      <property name="ant.file" value="C:\BarIlan\Assignment3\build.xml" />
+      <property name="stdout.encoding" value="cp862" />
+      <property name="path.separator" value=";" />
+      <property name="os.version" value="10.0" />
+      <property name="java.runtime.name" value="OpenJDK Runtime Environment" />
+      <property name="file.encoding" value="UTF-8" />
+      <property name="ant.project.invoked-targets" value="test" />
+      <property name="output.dist.dir" value="C:\BarIlan\Assignment3/build/dist" />
+      <property name="java.vm.name" value="OpenJDK 64-Bit Server VM" />
+      <property name="java.vendor.version" value="Temurin-27+35" />
+      <property name="ant.core.lib" value="C:\BarIlan\apache-ant-1.10.18\lib\ant.jar" />
+      <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues" />
+      <property name="java.io.tmpdir" value="C:\Users\shake\AppData\Local\Temp\" />
+      <property name="java.version" value="27" />
+      <property name="user.dir" value="C:\BarIlan\Assignment3" />
+      <property name="os.arch" value="amd64" />
+      <property name="java.vm.specification.name" value="Java Virtual Machine Specification" />
+      <property name="ant.home" value="C:\BarIlan\apache-ant-1.10.18" />
+      <property name="lib.dir" value="C:\BarIlan\Assignment3/lib" />
+      <property name="sun.os.patch.level" value="" />
+      <property name="lib.checkstyle.dir" value="C:\BarIlan\Assignment3/lib/checkstyle" />
+      <property name="native.encoding" value="Cp1255" />
+      <property name="ant.version" value="Apache Ant(TM) version 1.10.18 compiled on September 3 2026" />
+      <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Windows\system32;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\Docker\Docker\resources\bin;C:\Users\shake\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\shake\AppData\Local\Programs\Python\Python312\;C:\Users\shake\AppData\Local\Programs\Python\Launcher\;C:\Users\shake\AppData\Local\Microsoft\WindowsApps;C:\Users\shake\AppData\Local\GitHubDesktop\bin;C:\Users\shake\AppData\Roaming\npm;C:\BarIlan\apache-ant-1.10.18\bin;C:\BarIlan\IntelliJ IDEA 2026.2.3\bin;;." />
+      <property name="min.java.version" value="17" />
+      <property name="java.vm.info" value="mixed mode, sharing" />
+      <property name="java.vendor" value="Eclipse Adoptium" />
+      <property name="stderr.encoding" value="cp862" />
+      <property name="java.vm.version" value="27+35" />
+      <property name="stdin.encoding" value="cp862" />
+      <property name="app.java.version" value="27" />
+      <property name="sun.io.unicode.encoding" value="UnicodeLittle" />
+      <property name="ant.file.type.Assignment5" value="file" />
+      <property name="java.class.version" value="71.0" />
+      <property name="src.dir" value="C:\BarIlan\Assignment3/src" />
+      <property name="ant.project.default-target" value="run" />
+    </properties>
+  </testsuite>
+  <testsuite aborted="0" failures="0" id="7" name="UNKNOWN" package="" skipped="0" tests="0" time="0.001" timestamp="2026-12-21T13:55:01">
+    <properties>
+      <property name="ant.library.dir" value="C:\BarIlan\apache-ant-1.10.18\lib" />
+      <property name="ant.file.type" value="file" />
+      <property name="checkstyle.config.biuoop.test" value="C:\BarIlan\Assignment3/checkstyle/biuoop-test.xml" />
+      <property name="java.specification.version" value="27" />
+      <property name="ant.project.name" value="Assignment5" />
+      <property name="checkstyle.config.dir" value="C:\BarIlan\Assignment3/checkstyle" />
+      <property name="lib.compile.dir" value="C:\BarIlan\Assignment3/lib/compile" />
+      <property name="sun.cpu.isalist" value="amd64" />
+      <property name="lib.runtime.dir" value="C:\BarIlan\Assignment3/lib/runtime" />
+      <property name="sun.jnu.encoding" value="Cp1255" />
+      <property name="java.class.path" value="C:\BarIlan\apache-ant-1.10.18\lib\ant-launcher.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-antlr.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-bcel.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-bsf.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-log4j.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-oro.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-regexp.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-resolver.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-xalan2.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-commons-logging.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-commons-net.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-imageio.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jai.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jakartamail.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-javamail.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jdepend.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jmf.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jsch.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-junit.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-junit4.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-junitlauncher.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-launcher.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-netrexx.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-swing.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-testutil.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-xz.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant.jar" />
+      <property name="java.vm.vendor" value="Eclipse Adoptium" />
+      <property name="sun.arch.data.model" value="64" />
+      <property name="user.variant" value="" />
+      <property name="java.vendor.url" value="https://adoptium.net/" />
+      <property name="java.vm.specification.version" value="27" />
+      <property name="os.name" value="Windows 11" />
+      <property name="output.reports.dir" value="C:\BarIlan\Assignment3/build/test-reports" />
+      <property name="sun.java.launcher" value="SUN_STANDARD" />
+      <property name="user.country" value="IL" />
+      <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin" />
+      <property name="output.dir" value="C:\BarIlan\Assignment3/build" />
+      <property name="sun.java.command" value="org.apache.tools.ant.launch.Launcher test" />
+      <property name="junitreport.style.dir" value="C:\BarIlan\Assignment3/ant" />
+      <property name="jdk.debug" value="release" />
+      <property name="main.class" value="Main" />
+      <property name="sun.cpu.endian" value="little" />
+      <property name="test.dir" value="C:\BarIlan\Assignment3/test" />
+      <property name="output.production.dir" value="C:\BarIlan\Assignment3/build/production" />
+      <property name="user.home" value="C:\Users\shake" />
+      <property name="user.language" value="he" />
+      <property name="java.specification.vendor" value="Oracle Corporation" />
+      <property name="java.version.date" value="2026-09-15" />
+      <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot" />
+      <property name="basedir" value="C:\BarIlan\Assignment3" />
+      <property name="file.separator" value="\" />
+      <property name="java.vm.compressedOopsMode" value="Zero based" />
+      <property name="line.separator" value=" " />
+      <property name="ant.java.version" value="27" />
+      <property name="java.specification.name" value="Java Platform API Specification" />
+      <property name="java.vm.specification.vendor" value="Oracle Corporation" />
+      <property name="output.test.dir" value="C:\BarIlan\Assignment3/build/test" />
+      <property name="ant.file.Assignment5" value="C:\BarIlan\Assignment3\build.xml" />
+      <property name="user.script" value="" />
+      <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers" />
+      <property name="lib.test.dir" value="C:\BarIlan\Assignment3/lib/test" />
+      <property name="checkstyle.config.biuoop" value="C:\BarIlan\Assignment3/checkstyle/biuoop.xml" />
+      <property name="java.runtime.version" value="27+35" />
+      <property name="dist.jar" value="C:\BarIlan\Assignment3/build/dist/Assignment5-all.jar" />
+      <property name="user.name" value="shake" />
+      <property name="ant.file" value="C:\BarIlan\Assignment3\build.xml" />
+      <property name="stdout.encoding" value="cp862" />
+      <property name="path.separator" value=";" />
+      <property name="os.version" value="10.0" />
+      <property name="java.runtime.name" value="OpenJDK Runtime Environment" />
+      <property name="file.encoding" value="UTF-8" />
+      <property name="ant.project.invoked-targets" value="test" />
+      <property name="output.dist.dir" value="C:\BarIlan\Assignment3/build/dist" />
+      <property name="java.vm.name" value="OpenJDK 64-Bit Server VM" />
+      <property name="java.vendor.version" value="Temurin-27+35" />
+      <property name="ant.core.lib" value="C:\BarIlan\apache-ant-1.10.18\lib\ant.jar" />
+      <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues" />
+      <property name="java.io.tmpdir" value="C:\Users\shake\AppData\Local\Temp\" />
+      <property name="java.version" value="27" />
+      <property name="user.dir" value="C:\BarIlan\Assignment3" />
+      <property name="os.arch" value="amd64" />
+      <property name="java.vm.specification.name" value="Java Virtual Machine Specification" />
+      <property name="ant.home" value="C:\BarIlan\apache-ant-1.10.18" />
+      <property name="lib.dir" value="C:\BarIlan\Assignment3/lib" />
+      <property name="sun.os.patch.level" value="" />
+      <property name="lib.checkstyle.dir" value="C:\BarIlan\Assignment3/lib/checkstyle" />
+      <property name="native.encoding" value="Cp1255" />
+      <property name="ant.version" value="Apache Ant(TM) version 1.10.18 compiled on September 3 2026" />
+      <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Windows\system32;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\Docker\Docker\resources\bin;C:\Users\shake\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\shake\AppData\Local\Programs\Python\Python312\;C:\Users\shake\AppData\Local\Programs\Python\Launcher\;C:\Users\shake\AppData\Local\Microsoft\WindowsApps;C:\Users\shake\AppData\Local\GitHubDesktop\bin;C:\Users\shake\AppData\Roaming\npm;C:\BarIlan\apache-ant-1.10.18\bin;C:\BarIlan\IntelliJ IDEA 2026.2.3\bin;;." />
+      <property name="min.java.version" value="17" />
+      <property name="java.vm.info" value="mixed mode, sharing" />
+      <property name="java.vendor" value="Eclipse Adoptium" />
+      <property name="stderr.encoding" value="cp862" />
+      <property name="java.vm.version" value="27+35" />
+      <property name="stdin.encoding" value="cp862" />
+      <property name="app.java.version" value="27" />
+      <property name="sun.io.unicode.encoding" value="UnicodeLittle" />
+      <property name="ant.file.type.Assignment5" value="file" />
+      <property name="java.class.version" value="71.0" />
+      <property name="src.dir" value="C:\BarIlan\Assignment3/src" />
+      <property name="ant.project.default-target" value="run" />
+    </properties>
+  </testsuite>
+  <testsuite aborted="0" failures="0" id="8" name="UNKNOWN" package="" skipped="0" tests="0" time="0.0" timestamp="2026-12-21T13:55:01">
+    <properties>
+      <property name="ant.library.dir" value="C:\BarIlan\apache-ant-1.10.18\lib" />
+      <property name="ant.file.type" value="file" />
+      <property name="checkstyle.config.biuoop.test" value="C:\BarIlan\Assignment3/checkstyle/biuoop-test.xml" />
+      <property name="java.specification.version" value="27" />
+      <property name="ant.project.name" value="Assignment5" />
+      <property name="checkstyle.config.dir" value="C:\BarIlan\Assignment3/checkstyle" />
+      <property name="lib.compile.dir" value="C:\BarIlan\Assignment3/lib/compile" />
+      <property name="sun.cpu.isalist" value="amd64" />
+      <property name="lib.runtime.dir" value="C:\BarIlan\Assignment3/lib/runtime" />
+      <property name="sun.jnu.encoding" value="Cp1255" />
+      <property name="java.class.path" value="C:\BarIlan\apache-ant-1.10.18\lib\ant-launcher.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-antlr.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-bcel.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-bsf.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-log4j.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-oro.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-regexp.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-resolver.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-xalan2.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-commons-logging.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-commons-net.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-imageio.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jai.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jakartamail.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-javamail.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jdepend.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jmf.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jsch.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-junit.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-junit4.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-junitlauncher.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-launcher.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-netrexx.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-swing.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-testutil.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-xz.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant.jar" />
+      <property name="java.vm.vendor" value="Eclipse Adoptium" />
+      <property name="sun.arch.data.model" value="64" />
+      <property name="user.variant" value="" />
+      <property name="java.vendor.url" value="https://adoptium.net/" />
+      <property name="java.vm.specification.version" value="27" />
+      <property name="os.name" value="Windows 11" />
+      <property name="output.reports.dir" value="C:\BarIlan\Assignment3/build/test-reports" />
+      <property name="sun.java.launcher" value="SUN_STANDARD" />
+      <property name="user.country" value="IL" />
+      <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin" />
+      <property name="output.dir" value="C:\BarIlan\Assignment3/build" />
+      <property name="sun.java.command" value="org.apache.tools.ant.launch.Launcher test" />
+      <property name="junitreport.style.dir" value="C:\BarIlan\Assignment3/ant" />
+      <property name="jdk.debug" value="release" />
+      <property name="main.class" value="Main" />
+      <property name="sun.cpu.endian" value="little" />
+      <property name="test.dir" value="C:\BarIlan\Assignment3/test" />
+      <property name="output.production.dir" value="C:\BarIlan\Assignment3/build/production" />
+      <property name="user.home" value="C:\Users\shake" />
+      <property name="user.language" value="he" />
+      <property name="java.specification.vendor" value="Oracle Corporation" />
+      <property name="java.version.date" value="2026-09-15" />
+      <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot" />
+      <property name="basedir" value="C:\BarIlan\Assignment3" />
+      <property name="file.separator" value="\" />
+      <property name="java.vm.compressedOopsMode" value="Zero based" />
+      <property name="line.separator" value=" " />
+      <property name="ant.java.version" value="27" />
+      <property name="java.specification.name" value="Java Platform API Specification" />
+      <property name="java.vm.specification.vendor" value="Oracle Corporation" />
+      <property name="output.test.dir" value="C:\BarIlan\Assignment3/build/test" />
+      <property name="ant.file.Assignment5" value="C:\BarIlan\Assignment3\build.xml" />
+      <property name="user.script" value="" />
+      <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers" />
+      <property name="lib.test.dir" value="C:\BarIlan\Assignment3/lib/test" />
+      <property name="checkstyle.config.biuoop" value="C:\BarIlan\Assignment3/checkstyle/biuoop.xml" />
+      <property name="java.runtime.version" value="27+35" />
+      <property name="dist.jar" value="C:\BarIlan\Assignment3/build/dist/Assignment5-all.jar" />
+      <property name="user.name" value="shake" />
+      <property name="ant.file" value="C:\BarIlan\Assignment3\build.xml" />
+      <property name="stdout.encoding" value="cp862" />
+      <property name="path.separator" value=";" />
+      <property name="os.version" value="10.0" />
+      <property name="java.runtime.name" value="OpenJDK Runtime Environment" />
+      <property name="file.encoding" value="UTF-8" />
+      <property name="ant.project.invoked-targets" value="test" />
+      <property name="output.dist.dir" value="C:\BarIlan\Assignment3/build/dist" />
+      <property name="java.vm.name" value="OpenJDK 64-Bit Server VM" />
+      <property name="java.vendor.version" value="Temurin-27+35" />
+      <property name="ant.core.lib" value="C:\BarIlan\apache-ant-1.10.18\lib\ant.jar" />
+      <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues" />
+      <property name="java.io.tmpdir" value="C:\Users\shake\AppData\Local\Temp\" />
+      <property name="java.version" value="27" />
+      <property name="user.dir" value="C:\BarIlan\Assignment3" />
+      <property name="os.arch" value="amd64" />
+      <property name="java.vm.specification.name" value="Java Virtual Machine Specification" />
+      <property name="ant.home" value="C:\BarIlan\apache-ant-1.10.18" />
+      <property name="lib.dir" value="C:\BarIlan\Assignment3/lib" />
+      <property name="sun.os.patch.level" value="" />
+      <property name="lib.checkstyle.dir" value="C:\BarIlan\Assignment3/lib/checkstyle" />
+      <property name="native.encoding" value="Cp1255" />
+      <property name="ant.version" value="Apache Ant(TM) version 1.10.18 compiled on September 3 2026" />
+      <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Windows\system32;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\Docker\Docker\resources\bin;C:\Users\shake\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\shake\AppData\Local\Programs\Python\Python312\;C:\Users\shake\AppData\Local\Programs\Python\Launcher\;C:\Users\shake\AppData\Local\Microsoft\WindowsApps;C:\Users\shake\AppData\Local\GitHubDesktop\bin;C:\Users\shake\AppData\Roaming\npm;C:\BarIlan\apache-ant-1.10.18\bin;C:\BarIlan\IntelliJ IDEA 2026.2.3\bin;;." />
+      <property name="min.java.version" value="17" />
+      <property name="java.vm.info" value="mixed mode, sharing" />
+      <property name="java.vendor" value="Eclipse Adoptium" />
+      <property name="stderr.encoding" value="cp862" />
+      <property name="java.vm.version" value="27+35" />
+      <property name="stdin.encoding" value="cp862" />
+      <property name="app.java.version" value="27" />
+      <property name="sun.io.unicode.encoding" value="UnicodeLittle" />
+      <property name="ant.file.type.Assignment5" value="file" />
+      <property name="java.class.version" value="71.0" />
+      <property name="src.dir" value="C:\BarIlan\Assignment3/src" />
+      <property name="ant.project.default-target" value="run" />
+    </properties>
+  </testsuite>
+  <testsuite aborted="0" failures="0" id="9" name="UNKNOWN" package="" skipped="0" tests="0" time="0.001" timestamp="2026-12-21T13:55:01">
+    <properties>
+      <property name="ant.library.dir" value="C:\BarIlan\apache-ant-1.10.18\lib" />
+      <property name="ant.file.type" value="file" />
+      <property name="checkstyle.config.biuoop.test" value="C:\BarIlan\Assignment3/checkstyle/biuoop-test.xml" />
+      <property name="java.specification.version" value="27" />
+      <property name="ant.project.name" value="Assignment5" />
+      <property name="checkstyle.config.dir" value="C:\BarIlan\Assignment3/checkstyle" />
+      <property name="lib.compile.dir" value="C:\BarIlan\Assignment3/lib/compile" />
+      <property name="sun.cpu.isalist" value="amd64" />
+      <property name="lib.runtime.dir" value="C:\BarIlan\Assignment3/lib/runtime" />
+      <property name="sun.jnu.encoding" value="Cp1255" />
+      <property name="java.class.path" value="C:\BarIlan\apache-ant-1.10.18\lib\ant-launcher.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-antlr.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-bcel.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-bsf.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-log4j.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-oro.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-regexp.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-resolver.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-xalan2.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-commons-logging.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-commons-net.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-imageio.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jai.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jakartamail.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-javamail.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jdepend.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jmf.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jsch.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-junit.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-junit4.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-junitlauncher.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-launcher.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-netrexx.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-swing.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-testutil.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-xz.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant.jar" />
+      <property name="java.vm.vendor" value="Eclipse Adoptium" />
+      <property name="sun.arch.data.model" value="64" />
+      <property name="user.variant" value="" />
+      <property name="java.vendor.url" value="https://adoptium.net/" />
+      <property name="java.vm.specification.version" value="27" />
+      <property name="os.name" value="Windows 11" />
+      <property name="output.reports.dir" value="C:\BarIlan\Assignment3/build/test-reports" />
+      <property name="sun.java.launcher" value="SUN_STANDARD" />
+      <property name="user.country" value="IL" />
+      <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin" />
+      <property name="output.dir" value="C:\BarIlan\Assignment3/build" />
+      <property name="sun.java.command" value="org.apache.tools.ant.launch.Launcher test" />
+      <property name="junitreport.style.dir" value="C:\BarIlan\Assignment3/ant" />
+      <property name="jdk.debug" value="release" />
+      <property name="main.class" value="Main" />
+      <property name="sun.cpu.endian" value="little" />
+      <property name="test.dir" value="C:\BarIlan\Assignment3/test" />
+      <property name="output.production.dir" value="C:\BarIlan\Assignment3/build/production" />
+      <property name="user.home" value="C:\Users\shake" />
+      <property name="user.language" value="he" />
+      <property name="java.specification.vendor" value="Oracle Corporation" />
+      <property name="java.version.date" value="2026-09-15" />
+      <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot" />
+      <property name="basedir" value="C:\BarIlan\Assignment3" />
+      <property name="file.separator" value="\" />
+      <property name="java.vm.compressedOopsMode" value="Zero based" />
+      <property name="line.separator" value=" " />
+      <property name="ant.java.version" value="27" />
+      <property name="java.specification.name" value="Java Platform API Specification" />
+      <property name="java.vm.specification.vendor" value="Oracle Corporation" />
+      <property name="output.test.dir" value="C:\BarIlan\Assignment3/build/test" />
+      <property name="ant.file.Assignment5" value="C:\BarIlan\Assignment3\build.xml" />
+      <property name="user.script" value="" />
+      <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers" />
+      <property name="lib.test.dir" value="C:\BarIlan\Assignment3/lib/test" />
+      <property name="checkstyle.config.biuoop" value="C:\BarIlan\Assignment3/checkstyle/biuoop.xml" />
+      <property name="java.runtime.version" value="27+35" />
+      <property name="dist.jar" value="C:\BarIlan\Assignment3/build/dist/Assignment5-all.jar" />
+      <property name="user.name" value="shake" />
+      <property name="ant.file" value="C:\BarIlan\Assignment3\build.xml" />
+      <property name="stdout.encoding" value="cp862" />
+      <property name="path.separator" value=";" />
+      <property name="os.version" value="10.0" />
+      <property name="java.runtime.name" value="OpenJDK Runtime Environment" />
+      <property name="file.encoding" value="UTF-8" />
+      <property name="ant.project.invoked-targets" value="test" />
+      <property name="output.dist.dir" value="C:\BarIlan\Assignment3/build/dist" />
+      <property name="java.vm.name" value="OpenJDK 64-Bit Server VM" />
+      <property name="java.vendor.version" value="Temurin-27+35" />
+      <property name="ant.core.lib" value="C:\BarIlan\apache-ant-1.10.18\lib\ant.jar" />
+      <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues" />
+      <property name="java.io.tmpdir" value="C:\Users\shake\AppData\Local\Temp\" />
+      <property name="java.version" value="27" />
+      <property name="user.dir" value="C:\BarIlan\Assignment3" />
+      <property name="os.arch" value="amd64" />
+      <property name="java.vm.specification.name" value="Java Virtual Machine Specification" />
+      <property name="ant.home" value="C:\BarIlan\apache-ant-1.10.18" />
+      <property name="lib.dir" value="C:\BarIlan\Assignment3/lib" />
+      <property name="sun.os.patch.level" value="" />
+      <property name="lib.checkstyle.dir" value="C:\BarIlan\Assignment3/lib/checkstyle" />
+      <property name="native.encoding" value="Cp1255" />
+      <property name="ant.version" value="Apache Ant(TM) version 1.10.18 compiled on September 3 2026" />
+      <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Windows\system32;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\Docker\Docker\resources\bin;C:\Users\shake\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\shake\AppData\Local\Programs\Python\Python312\;C:\Users\shake\AppData\Local\Programs\Python\Launcher\;C:\Users\shake\AppData\Local\Microsoft\WindowsApps;C:\Users\shake\AppData\Local\GitHubDesktop\bin;C:\Users\shake\AppData\Roaming\npm;C:\BarIlan\apache-ant-1.10.18\bin;C:\BarIlan\IntelliJ IDEA 2026.2.3\bin;;." />
+      <property name="min.java.version" value="17" />
+      <property name="java.vm.info" value="mixed mode, sharing" />
+      <property name="java.vendor" value="Eclipse Adoptium" />
+      <property name="stderr.encoding" value="cp862" />
+      <property name="java.vm.version" value="27+35" />
+      <property name="stdin.encoding" value="cp862" />
+      <property name="app.java.version" value="27" />
+      <property name="sun.io.unicode.encoding" value="UnicodeLittle" />
+      <property name="ant.file.type.Assignment5" value="file" />
+      <property name="java.class.version" value="71.0" />
+      <property name="src.dir" value="C:\BarIlan\Assignment3/src" />
+      <property name="ant.project.default-target" value="run" />
+    </properties>
+  </testsuite>
+  <testsuite aborted="0" failures="0" id="10" name="UNKNOWN" package="" skipped="0" tests="0" time="0.001" timestamp="2026-12-21T13:55:01">
+    <properties>
+      <property name="ant.library.dir" value="C:\BarIlan\apache-ant-1.10.18\lib" />
+      <property name="ant.file.type" value="file" />
+      <property name="checkstyle.config.biuoop.test" value="C:\BarIlan\Assignment3/checkstyle/biuoop-test.xml" />
+      <property name="java.specification.version" value="27" />
+      <property name="ant.project.name" value="Assignment5" />
+      <property name="checkstyle.config.dir" value="C:\BarIlan\Assignment3/checkstyle" />
+      <property name="lib.compile.dir" value="C:\BarIlan\Assignment3/lib/compile" />
+      <property name="sun.cpu.isalist" value="amd64" />
+      <property name="lib.runtime.dir" value="C:\BarIlan\Assignment3/lib/runtime" />
+      <property name="sun.jnu.encoding" value="Cp1255" />
+      <property name="java.class.path" value="C:\BarIlan\apache-ant-1.10.18\lib\ant-launcher.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-antlr.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-bcel.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-bsf.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-log4j.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-oro.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-regexp.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-resolver.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-apache-xalan2.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-commons-logging.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-commons-net.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-imageio.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jai.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jakartamail.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-javamail.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jdepend.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jmf.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-jsch.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-junit.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-junit4.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-junitlauncher.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-launcher.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-netrexx.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-swing.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-testutil.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant-xz.jar;C:\BarIlan\apache-ant-1.10.18\lib\ant.jar" />
+      <property name="java.vm.vendor" value="Eclipse Adoptium" />
+      <property name="sun.arch.data.model" value="64" />
+      <property name="user.variant" value="" />
+      <property name="java.vendor.url" value="https://adoptium.net/" />
+      <property name="java.vm.specification.version" value="27" />
+      <property name="os.name" value="Windows 11" />
+      <property name="output.reports.dir" value="C:\BarIlan\Assignment3/build/test-reports" />
+      <property name="sun.java.launcher" value="SUN_STANDARD" />
+      <property name="user.country" value="IL" />
+      <property name="sun.boot.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin" />
+      <property name="output.dir" value="C:\BarIlan\Assignment3/build" />
+      <property name="sun.java.command" value="org.apache.tools.ant.launch.Launcher test" />
+      <property name="junitreport.style.dir" value="C:\BarIlan\Assignment3/ant" />
+      <property name="jdk.debug" value="release" />
+      <property name="main.class" value="Main" />
+      <property name="sun.cpu.endian" value="little" />
+      <property name="test.dir" value="C:\BarIlan\Assignment3/test" />
+      <property name="output.production.dir" value="C:\BarIlan\Assignment3/build/production" />
+      <property name="user.home" value="C:\Users\shake" />
+      <property name="user.language" value="he" />
+      <property name="java.specification.vendor" value="Oracle Corporation" />
+      <property name="java.version.date" value="2026-09-15" />
+      <property name="java.home" value="C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot" />
+      <property name="basedir" value="C:\BarIlan\Assignment3" />
+      <property name="file.separator" value="\" />
+      <property name="java.vm.compressedOopsMode" value="Zero based" />
+      <property name="line.separator" value=" " />
+      <property name="ant.java.version" value="27" />
+      <property name="java.specification.name" value="Java Platform API Specification" />
+      <property name="java.vm.specification.vendor" value="Oracle Corporation" />
+      <property name="output.test.dir" value="C:\BarIlan\Assignment3/build/test" />
+      <property name="ant.file.Assignment5" value="C:\BarIlan\Assignment3\build.xml" />
+      <property name="user.script" value="" />
+      <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers" />
+      <property name="lib.test.dir" value="C:\BarIlan\Assignment3/lib/test" />
+      <property name="checkstyle.config.biuoop" value="C:\BarIlan\Assignment3/checkstyle/biuoop.xml" />
+      <property name="java.runtime.version" value="27+35" />
+      <property name="dist.jar" value="C:\BarIlan\Assignment3/build/dist/Assignment5-all.jar" />
+      <property name="user.name" value="shake" />
+      <property name="ant.file" value="C:\BarIlan\Assignment3\build.xml" />
+      <property name="stdout.encoding" value="cp862" />
+      <property name="path.separator" value=";" />
+      <property name="os.version" value="10.0" />
+      <property name="java.runtime.name" value="OpenJDK Runtime Environment" />
+      <property name="file.encoding" value="UTF-8" />
+      <property name="ant.project.invoked-targets" value="test" />
+      <property name="output.dist.dir" value="C:\BarIlan\Assignment3/build/dist" />
+      <property name="java.vm.name" value="OpenJDK 64-Bit Server VM" />
+      <property name="java.vendor.version" value="Temurin-27+35" />
+      <property name="ant.core.lib" value="C:\BarIlan\apache-ant-1.10.18\lib\ant.jar" />
+      <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues" />
+      <property name="java.io.tmpdir" value="C:\Users\shake\AppData\Local\Temp\" />
+      <property name="java.version" value="27" />
+      <property name="user.dir" value="C:\BarIlan\Assignment3" />
+      <property name="os.arch" value="amd64" />
+      <property name="java.vm.specification.name" value="Java Virtual Machine Specification" />
+      <property name="ant.home" value="C:\BarIlan\apache-ant-1.10.18" />
+      <property name="lib.dir" value="C:\BarIlan\Assignment3/lib" />
+      <property name="sun.os.patch.level" value="" />
+      <property name="lib.checkstyle.dir" value="C:\BarIlan\Assignment3/lib/checkstyle" />
+      <property name="native.encoding" value="Cp1255" />
+      <property name="ant.version" value="Apache Ant(TM) version 1.10.18 compiled on September 3 2026" />
+      <property name="java.library.path" value="C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin;C:\Program Files\Eclipse Adoptium\jdk-27.0.0.35-hotspot\bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Windows\system32;C:\Program Files\dotnet\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\Program Files\Docker\Docker\resources\bin;C:\Users\shake\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\shake\AppData\Local\Programs\Python\Python312\;C:\Users\shake\AppData\Local\Programs\Python\Launcher\;C:\Users\shake\AppData\Local\Microsoft\WindowsApps;C:\Users\shake\AppData\Local\GitHubDesktop\bin;C:\Users\shake\AppData\Roaming\npm;C:\BarIlan\apache-ant-1.10.18\bin;C:\BarIlan\IntelliJ IDEA 2026.2.3\bin;;." />
+      <property name="min.java.version" value="17" />
+      <property name="java.vm.info" value="mixed mode, sharing" />
+      <property name="java.vendor" value="Eclipse Adoptium" />
+      <property name="stderr.encoding" value="cp862" />
+      <property name="java.vm.version" value="27+35" />
+      <property name="stdin.encoding" value="cp862" />
+      <property name="app.java.version" value="27" />
+      <property name="sun.io.unicode.encoding" value="UnicodeLittle" />
+      <property name="ant.file.type.Assignment5" value="file" />
+      <property name="java.class.version" value="71.0" />
+      <property name="src.dir" value="C:\BarIlan\Assignment3/src" />
+      <property name="ant.project.default-target" value="run" />
+    </properties>
+  </testsuite>
+</testsuites>
